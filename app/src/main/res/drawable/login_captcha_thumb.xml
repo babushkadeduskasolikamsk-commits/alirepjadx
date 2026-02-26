@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:state_enabled="false"
+        android:state_activated="true">
+        <layer-list>
+            <item android:id="@android:id/background">
+                <shape>
+                    <solid android:color="@color/transparent"/>
+                    <size
+                        android:height="@dimen/login_captcha_thumb_size"
+                        android:width="@dimen/login_captcha_thumb_size"/>
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+    <item
+        android:state_enabled="false"
+        android:state_activated="false">
+        <layer-list>
+            <item android:id="@android:id/background">
+                <shape>
+                    <solid android:color="@color/transparent"/>
+                    <size
+                        android:height="@dimen/login_captcha_thumb_size"
+                        android:width="@dimen/login_captcha_thumb_size"/>
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+    <item>
+        <layer-list>
+            <item android:id="@android:id/background">
+                <shape>
+                    <solid android:color="@android:color/transparent"/>
+                    <size
+                        android:height="@dimen/login_captcha_thumb_size"
+                        android:width="@dimen/login_captcha_thumb_size"/>
+                </shape>
+            </item>
+            <item
+                android:gravity="center"
+                android:drawable="@drawable/login_captcha_thumb_drawer"/>
+        </layer-list>
+    </item>
+</selector>

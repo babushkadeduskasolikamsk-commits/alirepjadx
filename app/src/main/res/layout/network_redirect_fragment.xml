@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.aliexpress.aer.kernel.design.progress.CircularProgressView
+        android:layout_gravity="center"
+        android:id="@+id/loader"
+        style="@style/Widget.Aer.Loader.Fresh.XL"/>
+    <com.aliexpress.aer.kernel.design.errorviews.ErrorScreenView
+        android:id="@+id/error_view"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+</FrameLayout>

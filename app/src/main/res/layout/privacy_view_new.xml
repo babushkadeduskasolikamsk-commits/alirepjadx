@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <View
+            android:id="@+id/id_top"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/space_24dp"/>
+        <TextView
+            android:textSize="@dimen/text_size_12"
+            android:textColor="@color/gray_898b92"
+            android:id="@+id/tv_message"
+            android:background="@color/white"
+            android:paddingLeft="@dimen/space_16dp"
+            android:paddingTop="@dimen/space_12dp"
+            android:paddingRight="@dimen/space_16dp"
+            android:paddingBottom="@dimen/space_12dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/id_top"
+            android:paddingStart="@dimen/space_16dp"
+            android:paddingEnd="@dimen/space_16dp"/>
+        <ImageView
+            android:id="@+id/iv_gdpr_close"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/icon_gdpr_close"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentRight="true"/>
+    </RelativeLayout>
+</ScrollView>

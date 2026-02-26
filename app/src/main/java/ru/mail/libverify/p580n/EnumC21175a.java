@@ -1,0 +1,198 @@
+package ru.mail.libverify.p580n;
+
+import kotlin.enums.EnumEntries;
+import kotlin.enums.EnumEntriesKt;
+
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* renamed from: ru.mail.libverify.n.a */
+/* loaded from: classes6.dex */
+public final class EnumC21175a {
+    private static final /* synthetic */ EnumEntries $ENTRIES;
+    private static final /* synthetic */ EnumC21175a[] $VALUES;
+    public static final EnumC21175a API_REQUEST_FAILURE;
+    public static final EnumC21175a CHECK_ACCOUNT_COMPLETED;
+    public static final EnumC21175a CHECK_ACCOUNT_STARTED;
+    public static final EnumC21175a CHECK_APPLICATION_COMPLETED;
+    public static final EnumC21175a INITIAL_VERIFICATION_RECEIVED;
+    public static final EnumC21175a INIT_TIME;
+    public static final EnumC21175a INSTANCE_ALIEN_SMS_INTERCEPTED;
+    public static final EnumC21175a INSTANCE_FETCHER_STARTED;
+    public static final EnumC21175a INSTANCE_FETCHER_STOPPED;
+    public static final EnumC21175a INSTANCE_RESET;
+    public static final EnumC21175a INSTANCE_SOFT_SIGNOUT;
+    public static final EnumC21175a NOTIFICATION_HISTORY_ADDED;
+    public static final EnumC21175a NOTIFICATION_HISTORY_ERASED;
+    public static final EnumC21175a NOTIFICATION_HISTORY_OPENED;
+    public static final EnumC21175a NOTIFICATION_HISTORY_REQUESTED;
+    public static final EnumC21175a NOTIFICATION_HISTORY_SHORTCUT_CREATED;
+    public static final EnumC21175a PHONECHECKER_NEW_CHECK_STARTED;
+    public static final EnumC21175a POPUP_CONFIRM_CLICKED;
+    public static final EnumC21175a POPUP_DISMISSED;
+    public static final EnumC21175a POPUP_EQUAL_SMS_RECEIVED;
+    public static final EnumC21175a POPUP_FULLSCREEN_OPENED;
+    public static final EnumC21175a POPUP_SETTINGS_OPENED;
+    public static final EnumC21175a PUSHTOKEN_FAILED_TO_OBTAIN;
+    public static final EnumC21175a PUSHTOKEN_RECEIVED_FIRST;
+    public static final EnumC21175a PUSHTOKEN_SERVICE_ERROR;
+    public static final EnumC21175a PUSH_COMPLETED;
+    public static final EnumC21175a PUSH_DUPLICATION;
+    public static final EnumC21175a PUSH_RECEIVED;
+    public static final EnumC21175a PUSH_SERVER_COMPLETED;
+    public static final EnumC21175a PUSH_STATUS_SUBMITTED;
+    public static final EnumC21175a SERVER_API_HOST_OVERRIDDEN;
+    public static final EnumC21175a SERVER_CLIENT_FAILURE;
+    public static final EnumC21175a SERVER_FAILURE;
+    public static final EnumC21175a SERVER_SWITCHED_TO_NEXT_API_HOST;
+    public static final EnumC21175a SESSION_CALL_INFO_RECEIVED;
+    public static final EnumC21175a SESSION_CALL_IN_CLICKED;
+    public static final EnumC21175a SESSION_CALL_IN_PROCESS;
+    public static final EnumC21175a SESSION_CALL_REJECTED;
+    public static final EnumC21175a SESSION_MOBILEID_CODE_RECEIVED;
+    public static final EnumC21175a SESSION_MOBILEID_REDIRECT;
+    public static final EnumC21175a SESSION_MOBILEID_REDIRECT_ERROR;
+    public static final EnumC21175a SESSION_MOBILEID_REDIRECT_LIMIT_REACHED;
+    public static final EnumC21175a SESSION_MOBILEID_URL_RECEIVED;
+    public static final EnumC21175a SETTINGS_REPORT_REUSE_CLICKED;
+    public static final EnumC21175a SETTINGS_TEMPORARY_BLOCK_CLICKED;
+    public static final EnumC21175a SMS_RETRIEVER_FAILURE;
+    public static final EnumC21175a SMS_RETRIEVER_INITIALIZED;
+    public static final EnumC21175a SMS_RETRIEVER_TIMEOUT;
+    public static final EnumC21175a VERIFICATION_CANCELLED;
+    public static final EnumC21175a VERIFICATION_COMPLETED;
+    public static final EnumC21175a VERIFICATION_COMPLETED_BACKGROUND;
+    public static final EnumC21175a VERIFICATION_IVR_REQUESTED;
+    public static final EnumC21175a VERIFICATION_NEWSMSCODE_REQUESTED;
+    public static final EnumC21175a VERIFICATION_PHONE_VALIDATED;
+    public static final EnumC21175a VERIFICATION_STARTED;
+    public static final EnumC21175a VERIFICATION_SWITCHED_BACKGROUND;
+
+    static {
+        EnumC21175a enumC21175a = new EnumC21175a("VERIFICATION_STARTED", 0);
+        VERIFICATION_STARTED = enumC21175a;
+        EnumC21175a enumC21175a2 = new EnumC21175a("VERIFICATION_COMPLETED", 1);
+        VERIFICATION_COMPLETED = enumC21175a2;
+        EnumC21175a enumC21175a3 = new EnumC21175a("VERIFICATION_PHONE_VALIDATED", 2);
+        VERIFICATION_PHONE_VALIDATED = enumC21175a3;
+        EnumC21175a enumC21175a4 = new EnumC21175a("VERIFICATION_IVR_REQUESTED", 3);
+        VERIFICATION_IVR_REQUESTED = enumC21175a4;
+        EnumC21175a enumC21175a5 = new EnumC21175a("VERIFICATION_CANCELLED", 4);
+        VERIFICATION_CANCELLED = enumC21175a5;
+        EnumC21175a enumC21175a6 = new EnumC21175a("VERIFICATION_COMPLETED_BACKGROUND", 5);
+        VERIFICATION_COMPLETED_BACKGROUND = enumC21175a6;
+        EnumC21175a enumC21175a7 = new EnumC21175a("VERIFICATION_SWITCHED_BACKGROUND", 6);
+        VERIFICATION_SWITCHED_BACKGROUND = enumC21175a7;
+        EnumC21175a enumC21175a8 = new EnumC21175a("VERIFICATION_NEWSMSCODE_REQUESTED", 7);
+        VERIFICATION_NEWSMSCODE_REQUESTED = enumC21175a8;
+        EnumC21175a enumC21175a9 = new EnumC21175a("PUSH_RECEIVED", 8);
+        PUSH_RECEIVED = enumC21175a9;
+        EnumC21175a enumC21175a10 = new EnumC21175a("PUSH_COMPLETED", 9);
+        PUSH_COMPLETED = enumC21175a10;
+        EnumC21175a enumC21175a11 = new EnumC21175a("PUSH_STATUS_SUBMITTED", 10);
+        PUSH_STATUS_SUBMITTED = enumC21175a11;
+        EnumC21175a enumC21175a12 = new EnumC21175a("PUSH_SERVER_COMPLETED", 11);
+        PUSH_SERVER_COMPLETED = enumC21175a12;
+        EnumC21175a enumC21175a13 = new EnumC21175a("PUSH_DUPLICATION", 12);
+        PUSH_DUPLICATION = enumC21175a13;
+        EnumC21175a enumC21175a14 = new EnumC21175a("POPUP_CONFIRM_CLICKED", 13);
+        POPUP_CONFIRM_CLICKED = enumC21175a14;
+        EnumC21175a enumC21175a15 = new EnumC21175a("NOTIFICATION_HISTORY_SHORTCUT_CREATED", 14);
+        NOTIFICATION_HISTORY_SHORTCUT_CREATED = enumC21175a15;
+        EnumC21175a enumC21175a16 = new EnumC21175a("NOTIFICATION_HISTORY_ERASED", 15);
+        NOTIFICATION_HISTORY_ERASED = enumC21175a16;
+        EnumC21175a enumC21175a17 = new EnumC21175a("NOTIFICATION_HISTORY_OPENED", 16);
+        NOTIFICATION_HISTORY_OPENED = enumC21175a17;
+        EnumC21175a enumC21175a18 = new EnumC21175a("NOTIFICATION_HISTORY_REQUESTED", 17);
+        NOTIFICATION_HISTORY_REQUESTED = enumC21175a18;
+        EnumC21175a enumC21175a19 = new EnumC21175a("NOTIFICATION_HISTORY_ADDED", 18);
+        NOTIFICATION_HISTORY_ADDED = enumC21175a19;
+        EnumC21175a enumC21175a20 = new EnumC21175a("POPUP_SETTINGS_OPENED", 19);
+        POPUP_SETTINGS_OPENED = enumC21175a20;
+        EnumC21175a enumC21175a21 = new EnumC21175a("POPUP_DISMISSED", 20);
+        POPUP_DISMISSED = enumC21175a21;
+        EnumC21175a enumC21175a22 = new EnumC21175a("POPUP_FULLSCREEN_OPENED", 21);
+        POPUP_FULLSCREEN_OPENED = enumC21175a22;
+        EnumC21175a enumC21175a23 = new EnumC21175a("POPUP_EQUAL_SMS_RECEIVED", 22);
+        POPUP_EQUAL_SMS_RECEIVED = enumC21175a23;
+        EnumC21175a enumC21175a24 = new EnumC21175a("SETTINGS_REPORT_REUSE_CLICKED", 23);
+        SETTINGS_REPORT_REUSE_CLICKED = enumC21175a24;
+        EnumC21175a enumC21175a25 = new EnumC21175a("SETTINGS_TEMPORARY_BLOCK_CLICKED", 24);
+        SETTINGS_TEMPORARY_BLOCK_CLICKED = enumC21175a25;
+        EnumC21175a enumC21175a26 = new EnumC21175a("PUSHTOKEN_RECEIVED_FIRST", 25);
+        PUSHTOKEN_RECEIVED_FIRST = enumC21175a26;
+        EnumC21175a enumC21175a27 = new EnumC21175a("PUSHTOKEN_FAILED_TO_OBTAIN", 26);
+        PUSHTOKEN_FAILED_TO_OBTAIN = enumC21175a27;
+        EnumC21175a enumC21175a28 = new EnumC21175a("PUSHTOKEN_SERVICE_ERROR", 27);
+        PUSHTOKEN_SERVICE_ERROR = enumC21175a28;
+        EnumC21175a enumC21175a29 = new EnumC21175a("INITIAL_VERIFICATION_RECEIVED", 28);
+        INITIAL_VERIFICATION_RECEIVED = enumC21175a29;
+        EnumC21175a enumC21175a30 = new EnumC21175a("SERVER_FAILURE", 29);
+        SERVER_FAILURE = enumC21175a30;
+        EnumC21175a enumC21175a31 = new EnumC21175a("SERVER_SWITCHED_TO_NEXT_API_HOST", 30);
+        SERVER_SWITCHED_TO_NEXT_API_HOST = enumC21175a31;
+        EnumC21175a enumC21175a32 = new EnumC21175a("SERVER_CLIENT_FAILURE", 31);
+        SERVER_CLIENT_FAILURE = enumC21175a32;
+        EnumC21175a enumC21175a33 = new EnumC21175a("SERVER_API_HOST_OVERRIDDEN", 32);
+        SERVER_API_HOST_OVERRIDDEN = enumC21175a33;
+        EnumC21175a enumC21175a34 = new EnumC21175a("API_REQUEST_FAILURE", 33);
+        API_REQUEST_FAILURE = enumC21175a34;
+        EnumC21175a enumC21175a35 = new EnumC21175a("INSTANCE_RESET", 34);
+        INSTANCE_RESET = enumC21175a35;
+        EnumC21175a enumC21175a36 = new EnumC21175a("PHONECHECKER_NEW_CHECK_STARTED", 35);
+        PHONECHECKER_NEW_CHECK_STARTED = enumC21175a36;
+        EnumC21175a enumC21175a37 = new EnumC21175a("INSTANCE_SOFT_SIGNOUT", 36);
+        INSTANCE_SOFT_SIGNOUT = enumC21175a37;
+        EnumC21175a enumC21175a38 = new EnumC21175a("CHECK_ACCOUNT_STARTED", 37);
+        CHECK_ACCOUNT_STARTED = enumC21175a38;
+        EnumC21175a enumC21175a39 = new EnumC21175a("CHECK_ACCOUNT_COMPLETED", 38);
+        CHECK_ACCOUNT_COMPLETED = enumC21175a39;
+        EnumC21175a enumC21175a40 = new EnumC21175a("CHECK_APPLICATION_COMPLETED", 39);
+        CHECK_APPLICATION_COMPLETED = enumC21175a40;
+        EnumC21175a enumC21175a41 = new EnumC21175a("SESSION_CALL_INFO_RECEIVED", 40);
+        SESSION_CALL_INFO_RECEIVED = enumC21175a41;
+        EnumC21175a enumC21175a42 = new EnumC21175a("SESSION_MOBILEID_URL_RECEIVED", 41);
+        SESSION_MOBILEID_URL_RECEIVED = enumC21175a42;
+        EnumC21175a enumC21175a43 = new EnumC21175a("SESSION_MOBILEID_CODE_RECEIVED", 42);
+        SESSION_MOBILEID_CODE_RECEIVED = enumC21175a43;
+        EnumC21175a enumC21175a44 = new EnumC21175a("SESSION_MOBILEID_REDIRECT", 43);
+        SESSION_MOBILEID_REDIRECT = enumC21175a44;
+        EnumC21175a enumC21175a45 = new EnumC21175a("SESSION_MOBILEID_REDIRECT_ERROR", 44);
+        SESSION_MOBILEID_REDIRECT_ERROR = enumC21175a45;
+        EnumC21175a enumC21175a46 = new EnumC21175a("SESSION_MOBILEID_REDIRECT_LIMIT_REACHED", 45);
+        SESSION_MOBILEID_REDIRECT_LIMIT_REACHED = enumC21175a46;
+        EnumC21175a enumC21175a47 = new EnumC21175a("SESSION_CALL_REJECTED", 46);
+        SESSION_CALL_REJECTED = enumC21175a47;
+        EnumC21175a enumC21175a48 = new EnumC21175a("INSTANCE_FETCHER_STARTED", 47);
+        INSTANCE_FETCHER_STARTED = enumC21175a48;
+        EnumC21175a enumC21175a49 = new EnumC21175a("INSTANCE_FETCHER_STOPPED", 48);
+        INSTANCE_FETCHER_STOPPED = enumC21175a49;
+        EnumC21175a enumC21175a50 = new EnumC21175a("INSTANCE_ALIEN_SMS_INTERCEPTED", 49);
+        INSTANCE_ALIEN_SMS_INTERCEPTED = enumC21175a50;
+        EnumC21175a enumC21175a51 = new EnumC21175a("SMS_RETRIEVER_INITIALIZED", 50);
+        SMS_RETRIEVER_INITIALIZED = enumC21175a51;
+        EnumC21175a enumC21175a52 = new EnumC21175a("SMS_RETRIEVER_FAILURE", 51);
+        SMS_RETRIEVER_FAILURE = enumC21175a52;
+        EnumC21175a enumC21175a53 = new EnumC21175a("SMS_RETRIEVER_TIMEOUT", 52);
+        SMS_RETRIEVER_TIMEOUT = enumC21175a53;
+        EnumC21175a enumC21175a54 = new EnumC21175a("SESSION_CALL_IN_PROCESS", 53);
+        SESSION_CALL_IN_PROCESS = enumC21175a54;
+        EnumC21175a enumC21175a55 = new EnumC21175a("SESSION_CALL_IN_CLICKED", 54);
+        SESSION_CALL_IN_CLICKED = enumC21175a55;
+        EnumC21175a enumC21175a56 = new EnumC21175a("INIT_TIME", 55);
+        INIT_TIME = enumC21175a56;
+        EnumC21175a[] enumC21175aArr = {enumC21175a, enumC21175a2, enumC21175a3, enumC21175a4, enumC21175a5, enumC21175a6, enumC21175a7, enumC21175a8, enumC21175a9, enumC21175a10, enumC21175a11, enumC21175a12, enumC21175a13, enumC21175a14, enumC21175a15, enumC21175a16, enumC21175a17, enumC21175a18, enumC21175a19, enumC21175a20, enumC21175a21, enumC21175a22, enumC21175a23, enumC21175a24, enumC21175a25, enumC21175a26, enumC21175a27, enumC21175a28, enumC21175a29, enumC21175a30, enumC21175a31, enumC21175a32, enumC21175a33, enumC21175a34, enumC21175a35, enumC21175a36, enumC21175a37, enumC21175a38, enumC21175a39, enumC21175a40, enumC21175a41, enumC21175a42, enumC21175a43, enumC21175a44, enumC21175a45, enumC21175a46, enumC21175a47, enumC21175a48, enumC21175a49, enumC21175a50, enumC21175a51, enumC21175a52, enumC21175a53, enumC21175a54, enumC21175a55, enumC21175a56};
+        $VALUES = enumC21175aArr;
+        $ENTRIES = EnumEntriesKt.enumEntries(enumC21175aArr);
+    }
+
+    private EnumC21175a(String str, int i11) {
+    }
+
+    public static EnumC21175a valueOf(String str) {
+        return (EnumC21175a) Enum.valueOf(EnumC21175a.class, str);
+    }
+
+    public static EnumC21175a[] values() {
+        return (EnumC21175a[]) $VALUES.clone();
+    }
+}

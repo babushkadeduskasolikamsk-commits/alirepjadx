@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Base.Theme.AppCompat" parent="@style/Base.V26.Theme.AppCompat">
+    </style>
+    <style name="Base.Theme.AppCompat.Light" parent="@style/Base.V26.Theme.AppCompat.Light">
+    </style>
+    <style name="Base.V26.Theme.AppCompat" parent="@style/Base.V23.Theme.AppCompat">
+        <item name="colorError">?android:attr/colorError</item>
+    </style>
+    <style name="Base.V26.Theme.AppCompat.Light" parent="@style/Base.V23.Theme.AppCompat.Light">
+        <item name="colorError">?android:attr/colorError</item>
+    </style>
+    <style name="Base.V26.Widget.AppCompat.Toolbar" parent="@style/Base.V7.Widget.AppCompat.Toolbar">
+        <item name="android:touchscreenBlocksFocus">true</item>
+        <item name="android:keyboardNavigationCluster">true</item>
+    </style>
+    <style name="Base.Widget.AppCompat.Toolbar" parent="@style/Base.V26.Widget.AppCompat.Toolbar">
+    </style>
+    <style name="Theme.Aer" parent="@style/Base.Theme.Aer">
+        <item name="android:autofilledHighlight">@drawable/aer_autofill_background</item>
+        <item name="bottomSheetDialogTheme">@style/Theme.Aer.BottomSheetDialog</item>
+        <item name="interactiveContentDisabled">@color/aer_gray_900_40</item>
+        <item name="interactiveContentDisabledInverse">@color/aer_white_40</item>
+        <item name="interactiveContentHover">@color/aer_gray_900_92</item>
+        <item name="interactiveContentHoverInverse">@color/aer_white_92</item>
+        <item name="interactiveContentPrimaryDefault">@color/aer_gray_900</item>
+        <item name="interactiveContentPrimaryDefaultInverse">@color/aer_white</item>
+        <item name="interactiveContentSecondaryDefault">@color/aer_gray_900_64</item>
+        <item name="interactiveContentSecondaryDefaultInverse">@color/aer_white_64</item>
+        <item name="interactiveFilledDisabled">@color/aer_gray_900_12</item>
+        <item name="interactiveFilledDisabledInverse">@color/aer_white_12</item>
+        <item name="interactiveFilledFloatingDefault">@color/aer_white_92</item>
+        <item name="interactiveFilledFloatingDefaultInverse">@color/aer_gray_900_92</item>
+        <item name="interactiveFilledFloatingHover">@color/aer_white</item>
+        <item name="interactiveFilledFloatingHoverInverse">@color/aer_gray_900</item>
+        <item name="interactiveFilledFloatingPressed">@color/aer_white</item>
+        <item name="interactiveFilledFloatingPressedInverse">@color/aer_gray_900</item>
+        <item name="interactiveFilledPrimaryDefault">@color/aer_red_800</item>
+        <item name="interactiveFilledPrimaryDisabled">@color/aer_gray_300</item>
+        <item name="interactiveFilledPrimaryHover">@color/aer_red_700</item>
+        <item name="interactiveFilledPrimaryPressed">@color/aer_red_700</item>
+        <item name="interactiveFilledSecondaryDefault">@color/aer_gray_300</item>
+        <item name="interactiveFilledSecondaryHover">@color/aer_gray_400</item>
+        <item name="interactiveFilledSecondaryPressed">@color/aer_gray_400</item>
+        <item name="interactiveFilledTertiaryDefault">@color/aer_gray_900_0</item>
+        <item name="interactiveFilledTertiaryDefaultInverse">@color/aer_white_0</item>
+        <item name="interactiveFilledTertiaryHover">@color/aer_gray_900_12</item>
+        <item name="interactiveFilledTertiaryHoverInverse">@color/aer_white_12</item>
+        <item name="interactiveFilledTertiaryPressed">@color/aer_gray_900_12</item>
+        <item name="interactiveFilledTertiaryPressedInverse">@color/aer_white_12</item>
+        <item name="interactiveOutlinedBgDefault">@color/aer_white</item>
+        <item name="interactiveOutlinedBgDefaultInverse">@color/aer_gray_900</item>
+        <item name="interactiveOutlinedBgDisabled">@color/aer_gray_900_12</item>
+        <item name="interactiveOutlinedBgDisabledInverse">@color/aer_white_12</item>
+        <item name="interactiveOutlinedBgFocus">@color/aer_white</item>
+        <item name="interactiveOutlinedBgFocusInverse">@color/aer_gray_900</item>
+        <item name="interactiveOutlinedBgHover">@color/aer_white</item>
+        <item name="interactiveOutlinedBgHoverInverse">@color/aer_gray_900</item>
+        <item name="interactiveOutlinedBorderDefault">@color/aer_gray_900_24</item>
+        <item name="interactiveOutlinedBorderDefaultInverse">@color/aer_white_24</item>
+        <item name="interactiveOutlinedBorderDisabled">@color/aer_gray_900_24</item>
+        <item name="interactiveOutlinedBorderDisabledInverse">@color/aer_white_24</item>
+        <item name="interactiveOutlinedBorderError">@color/aer_red_900</item>
+        <item name="interactiveOutlinedBorderFocus">@color/aer_gray_900</item>
+        <item name="interactiveOutlinedBorderFocusInverse">@color/aer_white</item>
+        <item name="interactiveOutlinedBorderHover">@color/aer_gray_900_64</item>
+        <item name="interactiveOutlinedBorderHoverInverse">@color/aer_white_64</item>
+        <item name="interactiveOutlinedBorderPrimaryDefault">@color/aer_gray_900</item>
+        <item name="interactiveOutlinedBorderPrimaryDefaultInverse">@color/aer_white_24</item>
+        <item name="interactiveOutlinedBorderSuccess">@color/aer_green_900</item>
+        <item name="progressCircleBackgroundColor">?attr/staticContentTertiaryInverse</item>
+        <item name="progressCircleColor">?attr/staticContentPrimaryInverse</item>
+        <item name="staticBgAlertPrimary">@color/aer_red_900</item>
+        <item name="staticBgAlertSecondary">@color/aer_red_100</item>
+        <item name="staticBgBorder">@color/aer_gray_900_24</item>
+        <item name="staticBgNeutralPrimary">@color/aer_gray_900</item>
+        <item name="staticBgNeutralSecondary">@color/aer_gray_900_12</item>
+        <item name="staticBgPrimary">@color/white</item>
+        <item name="staticBgSecondary">@color/aer_gray_300</item>
+        <item name="staticBgSelection">@color/aer_gray_900_12</item>
+        <item name="staticBgSuccessPrimary">@color/aer_green_alt_700</item>
+        <item name="staticBgSuccessSecondary">@color/aer_green_100</item>
+        <item name="staticBgWarningPrimary">@color/aer_yellow_alt_200</item>
+        <item name="staticBgWarningSecondary">@color/aer_yellow_200</item>
+        <item name="staticContentAlert">@color/aer_red_900</item>
+        <item name="staticContentBrand">@color/aer_red_800</item>
+        <item name="staticContentDisabled">@color/aer_gray_900_40</item>
+        <item name="staticContentDisabledInverse">@color/aer_white_24</item>
+        <item name="staticContentPrimary">@color/aer_gray_900</item>
+        <item name="staticContentPrimaryInverse">@color/aer_white</item>
+        <item name="staticContentSecondary">@color/aer_gray_900_64</item>
+        <item name="staticContentSecondaryInverse">@color/aer_white_64</item>
+        <item name="staticContentSuccess">@color/aer_green_alt_700</item>
+        <item name="staticContentTertiary">@color/aer_gray_900_40</item>
+        <item name="staticContentTertiaryInverse">@color/aer_white_40</item>
+        <item name="staticOverlayModal">@color/aer_gray_900_64</item>
+        <item name="staticOverlayPhoto">@color/aer_gray_900_6</item>
+    </style>
+    <style name="Theme.Aer.EdgeToEdgeBottomSheetDialog" parent="@style/Theme.Design.Light.BottomSheetDialog">
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:navigationBarColor">@color/transparent</item>
+        <item name="enableEdgeToEdge">true</item>
+    </style>
+    <style name="Theme.Aer.Fresh" parent="@style/Theme.MaterialComponents.Light.NoActionBar">
+        <item name="android:autofilledHighlight">@drawable/aer_autofill_background</item>
+        <item name="bgCTA">@color/aer_fresh_green_of_bhabua_800</item>
+        <item name="bgCTADisabled">@color/aer_fresh_green_200</item>
+        <item name="bgCTAHover">@color/aer_fresh_green_400</item>
+        <item name="bgPrimary">@color/aer_fresh_aircraft_white_800</item>
+        <item name="bgPrimaryDisabled">@color/aer_fresh_aircraft_white_400</item>
+        <item name="bgPrimaryHover">@color/aer_fresh_aircraft_white_600</item>
+        <item name="bgSecondary">@color/aer_fresh_aircraft_white_1400</item>
+        <item name="bgSecondaryDisabled">@color/aer_fresh_aircraft_white_1200</item>
+        <item name="bgSecondaryHover">@color/aer_fresh_aircraft_white_1300</item>
+        <item name="bgTransparent">@color/transparent</item>
+        <item name="bgTransparentDisabled">@color/transparent</item>
+        <item name="bgTransparentHover">@color/aer_fresh_aircraft_white_800</item>
+        <item name="borderCoupons">@color/aer_fresh_flush_amethyst_haze_200</item>
+        <item name="borderError">@color/aer_fresh_red_stop_700</item>
+        <item name="borderNormal">@color/aer_fresh_blue_gray_100</item>
+        <item name="borderNormalWithBg">@color/aer_fresh_additional_gray_40</item>
+        <item name="bottomSheetDialogTheme">@style/Theme.Aer.BottomSheetDialog</item>
+        <item name="fillBlueGrey">@color/aer_fresh_blue_gray_50</item>
+        <item name="fillBrand">@color/aer_fresh_red_stop_500</item>
+        <item name="fillGrey">@color/aer_fresh_gray_50</item>
+        <item name="iconAlert">@color/aer_fresh_red_stop_700</item>
+        <item name="iconBgIconDarker">@color/aer_fresh_additional_gray_40</item>
+        <item name="iconBrand">@color/aer_fresh_red_stop_500</item>
+        <item name="iconPrimary">@color/aer_fresh_aswad_black_800</item>
+        <item name="iconPrimaryDisabled">@color/aer_fresh_flush_amethyst_haze_800</item>
+        <item name="iconPrimaryInverse">@color/aer_fresh_white_800</item>
+        <item name="iconSalesLight">@color/aer_fresh_flush_orange_800</item>
+        <item name="iconSecondary">@color/aer_fresh_flush_amethyst_haze_800</item>
+        <item name="iconTertiaryDisabled">@color/aer_fresh_flush_amethyst_haze_400</item>
+        <item name="interactiveContentDisabled">@color/aer_gray_900_40</item>
+        <item name="interactiveContentDisabledInverse">@color/aer_white_40</item>
+        <item name="interactiveContentHover">@color/aer_gray_900_92</item>
+        <item name="interactiveContentHoverInverse">@color/aer_white_92</item>
+        <item name="interactiveContentPrimaryDefault">@color/aer_gray_900</item>
+        <item name="interactiveContentPrimaryDefaultInverse">@color/aer_white</item>
+        <item name="interactiveContentSecondaryDefault">@color/aer_gray_900_64</item>
+        <item name="interactiveContentSecondaryDefaultInverse">@color/aer_white_64</item>
+        <item name="interactiveFilledDisabled">@color/aer_gray_900_12</item>
+        <item name="interactiveFilledDisabledInverse">@color/aer_white_12</item>
+        <item name="interactiveFilledFloatingDefault">@color/aer_white_92</item>
+        <item name="interactiveFilledFloatingDefaultInverse">@color/aer_gray_900_92</item>
+        <item name="interactiveFilledFloatingHover">@color/aer_white</item>
+        <item name="interactiveFilledFloatingHoverInverse">@color/aer_gray_900</item>
+        <item name="interactiveFilledFloatingPressed">@color/aer_white</item>
+        <item name="interactiveFilledFloatingPressedInverse">@color/aer_gray_900</item>
+        <item name="interactiveFilledPrimaryDefault">@color/aer_red_800</item>
+        <item name="interactiveFilledPrimaryDisabled">@color/aer_gray_300</item>
+        <item name="interactiveFilledPrimaryHover">@color/aer_red_700</item>
+        <item name="interactiveFilledPrimaryPressed">@color/aer_red_700</item>
+        <item name="interactiveFilledSecondaryDefault">@color/aer_gray_300</item>
+        <item name="interactiveFilledSecondaryHover">@color/aer_gray_400</item>
+        <item name="interactiveFilledSecondaryPressed">@color/aer_gray_400</item>
+        <item name="interactiveFilledTertiaryDefault">@color/aer_gray_900_0</item>
+        <item name="interactiveFilledTertiaryDefaultInverse">@color/aer_white_0</item>
+        <item name="interactiveFilledTertiaryHover">@color/aer_gray_900_12</item>
+        <item name="interactiveFilledTertiaryHoverInverse">@color/aer_white_12</item>
+        <item name="interactiveFilledTertiaryPressed">@color/aer_gray_900_12</item>
+        <item name="interactiveFilledTertiaryPressedInverse">@color/aer_white_12</item>
+        <item name="interactiveOutlinedBgDefault">@color/aer_white</item>
+        <item name="interactiveOutlinedBgDefaultInverse">@color/aer_gray_900</item>
+        <item name="interactiveOutlinedBgDisabled">@color/aer_gray_900_12</item>
+        <item name="interactiveOutlinedBgDisabledInverse">@color/aer_white_12</item>
+        <item name="interactiveOutlinedBgFocus">@color/aer_white</item>
+        <item name="interactiveOutlinedBgFocusInverse">@color/aer_gray_900</item>
+        <item name="interactiveOutlinedBgHover">@color/aer_white</item>
+        <item name="interactiveOutlinedBgHoverInverse">@color/aer_gray_900</item>
+        <item name="interactiveOutlinedBorderDefault">@color/aer_gray_900_24</item>
+        <item name="interactiveOutlinedBorderDefaultInverse">@color/aer_white_24</item>
+        <item name="interactiveOutlinedBorderDisabled">@color/aer_gray_900_24</item>
+        <item name="interactiveOutlinedBorderDisabledInverse">@color/aer_white_24</item>
+        <item name="interactiveOutlinedBorderError">@color/aer_red_900</item>
+        <item name="interactiveOutlinedBorderFocus">@color/aer_gray_900</item>
+        <item name="interactiveOutlinedBorderFocusInverse">@color/aer_white</item>
+        <item name="interactiveOutlinedBorderHover">@color/aer_gray_900_64</item>
+        <item name="interactiveOutlinedBorderHoverInverse">@color/aer_white_64</item>
+        <item name="interactiveOutlinedBorderPrimaryDefault">@color/aer_gray_900</item>
+        <item name="interactiveOutlinedBorderPrimaryDefaultInverse">@color/aer_white_24</item>
+        <item name="interactiveOutlinedBorderSuccess">@color/aer_green_900</item>
+        <item name="progressCircleBackgroundColor">?attr/staticContentTertiaryInverse</item>
+        <item name="progressCircleColor">?attr/staticContentPrimaryInverse</item>
+        <item name="staticBgAlertPrimary">@color/aer_red_900</item>
+        <item name="staticBgAlertSecondary">@color/aer_red_100</item>
+        <item name="staticBgBorder">@color/aer_gray_900_24</item>
+        <item name="staticBgNeutralPrimary">@color/aer_gray_900</item>
+        <item name="staticBgNeutralSecondary">@color/aer_gray_900_12</item>
+        <item name="staticBgPrimary">@color/white</item>
+        <item name="staticBgSecondary">@color/aer_gray_300</item>
+        <item name="staticBgSelection">@color/aer_gray_900_12</item>
+        <item name="staticBgSuccessPrimary">@color/aer_green_alt_700</item>
+        <item name="staticBgSuccessSecondary">@color/aer_green_100</item>
+        <item name="staticBgWarningPrimary">@color/aer_yellow_alt_200</item>
+        <item name="staticBgWarningSecondary">@color/aer_yellow_200</item>
+        <item name="staticContentAlert">@color/aer_red_900</item>
+        <item name="staticContentBrand">@color/aer_red_800</item>
+        <item name="staticContentDisabled">@color/aer_gray_900_40</item>
+        <item name="staticContentDisabledInverse">@color/aer_white_24</item>
+        <item name="staticContentPrimary">@color/aer_gray_900</item>
+        <item name="staticContentPrimaryInverse">@color/aer_white</item>
+        <item name="staticContentSecondary">@color/aer_gray_900_64</item>
+        <item name="staticContentSecondaryInverse">@color/aer_white_64</item>
+        <item name="staticContentSuccess">@color/aer_green_alt_700</item>
+        <item name="staticContentTertiary">@color/aer_gray_900_40</item>
+        <item name="staticContentTertiaryInverse">@color/aer_white_40</item>
+        <item name="staticOverlayModal">@color/aer_gray_900_64</item>
+        <item name="staticOverlayPhoto">@color/aer_gray_900_6</item>
+        <item name="textBrand">@color/aer_fresh_red_stop_500</item>
+        <item name="textContrast">@color/aer_fresh_white_800</item>
+        <item name="textLink">@color/aer_fresh_flush_blue_800</item>
+        <item name="textPrimary">@color/aer_fresh_aswad_black_800</item>
+        <item name="textPrimaryDisabled">@color/aer_fresh_pompeii_800</item>
+        <item name="textPrimaryInverse">@color/aer_fresh_white_800</item>
+        <item name="textSalesPrimary">@color/aer_fresh_flush_orange_800</item>
+        <item name="textSecondary">@color/aer_fresh_flush_amethyst_haze_900</item>
+        <item name="textTertiary">@color/aer_fresh_flush_amethyst_haze_800</item>
+        <item name="textTertiaryDisabled">@color/aer_fresh_flush_amethyst_haze_300</item>
+    </style>
+    <style name="Widget.Design.AppBarLayout" parent="@android:style/Widget">
+        <item name="android:background">?attr/colorPrimary</item>
+        <item name="android:stateListAnimator">@animator/design_appbar_state_list_animator</item>
+        <item name="android:touchscreenBlocksFocus">true</item>
+        <item name="android:keyboardNavigationCluster">true</item>
+    </style>
+</resources>

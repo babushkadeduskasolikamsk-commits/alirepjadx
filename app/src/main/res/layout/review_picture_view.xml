@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="@drawable/pictures_background"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.alibaba.aliexpress.painter.widget.RemoteImageView
+        android:id="@+id/picture"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:adjustViewBounds="true"/>
+    <View
+        android:id="@+id/overlay_view"
+        android:background="@drawable/pictures_overlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+    <com.aliexpress.aer.kernel.design.progress.CircularProgressView
+        android:layout_gravity="center"
+        android:id="@+id/review_picture_progress_bar"
+        style="@style/Widget.Aer.Loader.Fresh.L"/>
+    <androidx.appcompat.widget.AppCompatImageView
+        android:layout_gravity="center"
+        android:id="@+id/refresh_button"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/ic_try_again"/>
+    <androidx.appcompat.widget.AppCompatImageView
+        android:layout_gravity="end|top"
+        android:id="@+id/remove_picture_button"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:layout_marginTop="8dp"
+        android:src="@drawable/ic_button_remove_picture_enabled"
+        android:layout_marginEnd="8dp"/>
+</merge>

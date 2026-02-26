@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:theme="@style/Theme.Aer"
+    android:background="@drawable/view_informer_background"
+    android:padding="@dimen/space_12"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textColor="@color/black_222222"
+        android:id="@+id/informer_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        style="@style/TextAppearance.Aer.Heading.L"/>
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textColor="@color/black_222222"
+        android:id="@+id/informer_body"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_4"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/informer_title"
+        style="@style/TextAppearance.Aer.Body.M"/>
+    <com.aliexpress.aer.kernel.design.buttons.AerButton
+        android:id="@+id/informer_button"
+        android:layout_marginTop="@dimen/space_8"
+        android:text="@string/informer_button"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/informer_body"
+        style="@style/Widget.Aer.Button.Medium.FloatingInverse"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

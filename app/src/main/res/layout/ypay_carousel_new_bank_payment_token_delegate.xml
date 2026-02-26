@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="@dimen/ypay_grid_96"
+    android:minWidth="@dimen/ypay_grid_124">
+    <View
+        android:id="@+id/ypayCarouselNewPaymentTokenData"
+        android:layout_width="@dimen/ypay_match_constraints"
+        android:layout_height="@dimen/ypay_grid_72"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <ImageView
+        android:id="@+id/ypayCarouselNewPaymentTokenLogo"
+        android:layout_width="@dimen/ypay_grid_32"
+        android:layout_height="@dimen/ypay_grid_32"
+        android:src="@drawable/ypay_ic_new_payment_token_circle"
+        android:layout_marginStart="@dimen/ypay_grid_10"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <TextView
+        android:textAppearance="@style/YPayTextAppearance.Text.XS.Medium"
+        android:id="@+id/ypayCarouselNewPaymentTokenTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/ypay_new_account"
+        android:layout_marginStart="@dimen/ypay_grid_10"
+        android:layout_marginEnd="@dimen/ypay_grid_16"
+        app:layout_constraintBottom_toBottomOf="@+id/ypayCarouselNewPaymentTokenLogo"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0"
+        app:layout_constraintStart_toEndOf="@+id/ypayCarouselNewPaymentTokenLogo"
+        app:layout_constraintTop_toTopOf="@+id/ypayCarouselNewPaymentTokenLogo"/>
+    <com.yandex.pay.core.widgets.CashbackBadgeView
+        android:id="@+id/ypayCarouselNewPaymentTokenCashback"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/ypay_grid_4"
+        android:layout_marginEnd="@dimen/ypay_grid_4"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="@color/white"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:background="@color/theme_primary"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="56dp">
+        <ImageButton
+            android:id="@+id/iv_close"
+            android:background="@drawable/selectable_ripple_item"
+            android:clickable="true"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:src="@drawable/ic_close_md"/>
+        <TextView
+            android:textSize="@dimen/text_size_18"
+            android:textColor="@android:color/white"
+            android:id="@+id/tv_title"
+            android:paddingLeft="16dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/menu_share"
+            android:maxLines="2"/>
+    </LinearLayout>
+    <GridView
+        android:id="@+id/gv_share_list"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:listSelector="@drawable/selectable_ripple_item"
+        android:numColumns="4"/>
+</LinearLayout>

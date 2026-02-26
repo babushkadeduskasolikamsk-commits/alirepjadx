@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android">
+    <include
+        android:id="@+id/editViewClose"
+        layout="@layout/sliding_hint_aer_input_edit_view_close"/>
+    <TextView
+        android:textAppearance="@style/TextAppearance.Aer.Body.XS"
+        android:id="@+id/captionText"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_4"
+        android:layout_marginStart="@dimen/space_20dp"
+        android:layout_marginEnd="@dimen/space_8"/>
+    <TextView
+        android:textAppearance="@style/TextAppearance.Aer.Body.XS"
+        android:textColor="?attr/interactiveOutlinedBorderError"
+        android:id="@+id/errorText"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_4"
+        android:layout_marginStart="@dimen/space_20dp"
+        android:layout_marginEnd="@dimen/aer_input_margin_left"/>
+</merge>

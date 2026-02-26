@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/content_sp_grid_feed_floor_pic"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <com.alibaba.aliexpress.painter.widget.RemoteImageView
+        android:id="@+id/iv_block0"
+        android:layout_width="match_parent"
+        android:layout_height="374dp"
+        android:scaleType="centerCrop"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentStart="true"/>
+    <com.alibaba.aliexpress.painter.widget.RemoteImageView
+        android:id="@+id/iv_block1"
+        android:layout_width="174dp"
+        android:layout_height="208dp"
+        android:layout_marginLeft="@dimen/space_12dp"
+        android:scaleType="centerCrop"
+        android:layout_toRightOf="@+id/iv_block0"
+        android:layout_marginStart="@dimen/space_12dp"
+        android:layout_toEndOf="@+id/iv_block0"/>
+    <com.alibaba.aliexpress.painter.widget.RemoteImageView
+        android:id="@+id/iv_block2"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:layout_marginLeft="@dimen/space_12dp"
+        android:scaleType="centerCrop"
+        android:layout_toRightOf="@+id/iv_block1"
+        android:layout_marginStart="@dimen/space_12dp"
+        android:layout_toEndOf="@+id/iv_block1"/>
+    <com.alibaba.aliexpress.painter.widget.RemoteImageView
+        android:id="@+id/iv_block3"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:layout_marginLeft="@dimen/space_12dp"
+        android:layout_marginTop="@dimen/space_12dp"
+        android:scaleType="centerCrop"
+        android:layout_toRightOf="@+id/iv_block1"
+        android:layout_below="@+id/iv_block2"
+        android:layout_marginStart="@dimen/space_12dp"
+        android:layout_toEndOf="@+id/iv_block1"/>
+</RelativeLayout>

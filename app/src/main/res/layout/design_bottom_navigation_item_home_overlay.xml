@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_gravity="center"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.alibaba.aliexpress.painter.widget.RoundImageView
+        android:layout_gravity="center"
+        android:id="@+id/feed_item_icon"
+        android:background="@drawable/round_navigation_item_icon_background_gap_1px"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:scaleType="centerCrop"/>
+</FrameLayout>

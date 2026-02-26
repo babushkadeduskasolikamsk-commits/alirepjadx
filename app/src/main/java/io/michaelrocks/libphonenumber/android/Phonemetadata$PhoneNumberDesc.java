@@ -1,0 +1,173 @@
+package io.michaelrocks.libphonenumber.android;
+
+import java.io.Externalizable;
+import java.io.IOException;
+import java.io.ObjectInput;
+import java.io.ObjectOutput;
+import java.util.ArrayList;
+import java.util.List;
+
+/* loaded from: classes6.dex */
+public class Phonemetadata$PhoneNumberDesc implements Externalizable {
+    private static final long serialVersionUID = 1;
+    private boolean hasExampleNumber;
+    private boolean hasNationalNumberPattern;
+    private String nationalNumberPattern_ = "";
+    private List<Integer> possibleLength_ = new ArrayList();
+    private List<Integer> possibleLengthLocalOnly_ = new ArrayList();
+    private String exampleNumber_ = "";
+
+    public static final class Builder extends Phonemetadata$PhoneNumberDesc {
+        public Phonemetadata$PhoneNumberDesc build() {
+            return this;
+        }
+
+        public Builder mergeFrom(Phonemetadata$PhoneNumberDesc phonemetadata$PhoneNumberDesc) {
+            if (phonemetadata$PhoneNumberDesc.hasNationalNumberPattern()) {
+                setNationalNumberPattern(phonemetadata$PhoneNumberDesc.getNationalNumberPattern());
+            }
+            for (int i11 = 0; i11 < phonemetadata$PhoneNumberDesc.getPossibleLengthCount(); i11++) {
+                addPossibleLength(phonemetadata$PhoneNumberDesc.getPossibleLength(i11));
+            }
+            for (int i12 = 0; i12 < phonemetadata$PhoneNumberDesc.getPossibleLengthLocalOnlyCount(); i12++) {
+                addPossibleLengthLocalOnly(phonemetadata$PhoneNumberDesc.getPossibleLengthLocalOnly(i12));
+            }
+            if (phonemetadata$PhoneNumberDesc.hasExampleNumber()) {
+                setExampleNumber(phonemetadata$PhoneNumberDesc.getExampleNumber());
+            }
+            return this;
+        }
+    }
+
+    public static Builder newBuilder() {
+        return new Builder();
+    }
+
+    public Phonemetadata$PhoneNumberDesc addPossibleLength(int i11) {
+        this.possibleLength_.add(Integer.valueOf(i11));
+        return this;
+    }
+
+    public Phonemetadata$PhoneNumberDesc addPossibleLengthLocalOnly(int i11) {
+        this.possibleLengthLocalOnly_.add(Integer.valueOf(i11));
+        return this;
+    }
+
+    public Phonemetadata$PhoneNumberDesc clearExampleNumber() {
+        this.hasExampleNumber = false;
+        this.exampleNumber_ = "";
+        return this;
+    }
+
+    public Phonemetadata$PhoneNumberDesc clearNationalNumberPattern() {
+        this.hasNationalNumberPattern = false;
+        this.nationalNumberPattern_ = "";
+        return this;
+    }
+
+    public Phonemetadata$PhoneNumberDesc clearPossibleLength() {
+        this.possibleLength_.clear();
+        return this;
+    }
+
+    public Phonemetadata$PhoneNumberDesc clearPossibleLengthLocalOnly() {
+        this.possibleLengthLocalOnly_.clear();
+        return this;
+    }
+
+    public boolean exactlySameAs(Phonemetadata$PhoneNumberDesc phonemetadata$PhoneNumberDesc) {
+        return this.nationalNumberPattern_.equals(phonemetadata$PhoneNumberDesc.nationalNumberPattern_) && this.possibleLength_.equals(phonemetadata$PhoneNumberDesc.possibleLength_) && this.possibleLengthLocalOnly_.equals(phonemetadata$PhoneNumberDesc.possibleLengthLocalOnly_) && this.exampleNumber_.equals(phonemetadata$PhoneNumberDesc.exampleNumber_);
+    }
+
+    public String getExampleNumber() {
+        return this.exampleNumber_;
+    }
+
+    public String getNationalNumberPattern() {
+        return this.nationalNumberPattern_;
+    }
+
+    public int getPossibleLength(int i11) {
+        return this.possibleLength_.get(i11).intValue();
+    }
+
+    public int getPossibleLengthCount() {
+        return this.possibleLength_.size();
+    }
+
+    public List<Integer> getPossibleLengthList() {
+        return this.possibleLength_;
+    }
+
+    public int getPossibleLengthLocalOnly(int i11) {
+        return this.possibleLengthLocalOnly_.get(i11).intValue();
+    }
+
+    public int getPossibleLengthLocalOnlyCount() {
+        return this.possibleLengthLocalOnly_.size();
+    }
+
+    public List<Integer> getPossibleLengthLocalOnlyList() {
+        return this.possibleLengthLocalOnly_;
+    }
+
+    public boolean hasExampleNumber() {
+        return this.hasExampleNumber;
+    }
+
+    public boolean hasNationalNumberPattern() {
+        return this.hasNationalNumberPattern;
+    }
+
+    @Override // java.io.Externalizable
+    public void readExternal(ObjectInput objectInput) throws IOException {
+        if (objectInput.readBoolean()) {
+            setNationalNumberPattern(objectInput.readUTF());
+        }
+        int i11 = objectInput.readInt();
+        for (int i12 = 0; i12 < i11; i12++) {
+            this.possibleLength_.add(Integer.valueOf(objectInput.readInt()));
+        }
+        int i13 = objectInput.readInt();
+        for (int i14 = 0; i14 < i13; i14++) {
+            this.possibleLengthLocalOnly_.add(Integer.valueOf(objectInput.readInt()));
+        }
+        if (objectInput.readBoolean()) {
+            setExampleNumber(objectInput.readUTF());
+        }
+    }
+
+    public Phonemetadata$PhoneNumberDesc setExampleNumber(String str) {
+        this.hasExampleNumber = true;
+        this.exampleNumber_ = str;
+        return this;
+    }
+
+    public Phonemetadata$PhoneNumberDesc setNationalNumberPattern(String str) {
+        this.hasNationalNumberPattern = true;
+        this.nationalNumberPattern_ = str;
+        return this;
+    }
+
+    @Override // java.io.Externalizable
+    public void writeExternal(ObjectOutput objectOutput) throws IOException {
+        objectOutput.writeBoolean(this.hasNationalNumberPattern);
+        if (this.hasNationalNumberPattern) {
+            objectOutput.writeUTF(this.nationalNumberPattern_);
+        }
+        int possibleLengthCount = getPossibleLengthCount();
+        objectOutput.writeInt(possibleLengthCount);
+        for (int i11 = 0; i11 < possibleLengthCount; i11++) {
+            objectOutput.writeInt(this.possibleLength_.get(i11).intValue());
+        }
+        int possibleLengthLocalOnlyCount = getPossibleLengthLocalOnlyCount();
+        objectOutput.writeInt(possibleLengthLocalOnlyCount);
+        for (int i12 = 0; i12 < possibleLengthLocalOnlyCount; i12++) {
+            objectOutput.writeInt(this.possibleLengthLocalOnly_.get(i12).intValue());
+        }
+        objectOutput.writeBoolean(this.hasExampleNumber);
+        if (this.hasExampleNumber) {
+            objectOutput.writeUTF(this.exampleNumber_);
+        }
+    }
+}

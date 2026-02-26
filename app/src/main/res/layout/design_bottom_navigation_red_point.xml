@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_gravity="center"
+    android:id="@+id/fl_red_point"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.alibaba.aliexpress.painter.widget.RoundImageView
+        android:layout_gravity="center_horizontal"
+        android:id="@+id/feed_item_icon"
+        android:background="@drawable/navigation_button_red_point"
+        android:layout_width="@dimen/space_8dp"
+        android:layout_height="@dimen/space_8dp"
+        android:layout_marginLeft="@dimen/space_10dp"
+        android:layout_marginTop="@dimen/space_8dp"
+        android:scaleType="centerCrop"
+        android:layout_marginStart="@dimen/space_10dp"/>
+</FrameLayout>

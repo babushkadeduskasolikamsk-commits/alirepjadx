@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="27dp"
+    android:width="26dp">
+    <item>
+        <vector
+            android:tint="@color/ypay_surface_elevated_100"
+            android:height="27dp"
+            android:width="26dp"
+            android:viewportWidth="26"
+            android:viewportHeight="27">
+            <path
+                android:fillColor="#ffffff"
+                android:pathData="M13,0.5L13,0.5A13,13 0,0 1,26 13.5L26,13.5A13,13 0,0 1,13 26.5L13,26.5A13,13 0,0 1,0 13.5L0,13.5A13,13 0,0 1,13 0.5z"/>
+        </vector>
+    </item>
+    <item>
+        <vector
+            android:tint="@color/ypay_text_positive"
+            android:height="27dp"
+            android:width="26dp"
+            android:viewportWidth="26"
+            android:viewportHeight="27">
+            <path
+                android:fillColor="#00a85a"
+                android:pathData="M5,13.5C5,17.918 8.582,21.5 13,21.5C17.418,21.5 21,17.918 21,13.5C21,9.082 17.418,5.5 13,5.5C8.582,5.5 5,9.082 5,13.5ZM16.747,12.162C17.114,11.749 17.077,11.117 16.664,10.75C16.252,10.383 15.62,10.42 15.253,10.833L11.957,14.54L10.707,13.29C10.317,12.9 9.683,12.9 9.293,13.29C8.902,13.681 8.902,14.314 9.293,14.704L11.293,16.704C11.488,16.899 11.754,17.005 12.029,16.997C12.305,16.989 12.564,16.868 12.747,16.662L16.747,12.162Z"/>
+        </vector>
+    </item>
+</layer-list>

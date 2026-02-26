@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:id="@+id/ll_loading_error"
+    android:background="@color/Gray_eeeeee"
+    android:visibility="gone"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.alibaba.felin.core.text.CustomTextView
+        android:textSize="@dimen/text_size_16"
+        android:textColor="@color/Gray_999999"
+        android:gravity="center_vertical"
+        android:layout_gravity="center"
+        android:id="@+id/tv_loading_error_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="32dp"
+        android:layout_marginRight="32dp"
+        android:text="@string/network_error"
+        android:layout_marginStart="32dp"
+        android:layout_marginEnd="32dp"/>
+    <Button
+        android:textColor="@color/white_ffffff"
+        android:id="@+id/btn_error_retry"
+        android:layout_width="wrap_content"
+        android:layout_marginTop="48dp"
+        android:text="@string/refresh_page"
+        style="@style/MainButtonAccent"/>
+</LinearLayout>

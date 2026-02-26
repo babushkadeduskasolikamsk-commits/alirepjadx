@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="moduleMemberAccountCommon_verification_callTitle">
+        <item quantity="one">Введите последнюю %1$d цифру входящего номера</item>
+        <item quantity="few">Введите последние %1$d цифры входящего номера</item>
+        <item quantity="many">Введите последние %1$d цифр входящего номера</item>
+        <item quantity="other">Введите последние %1$d цифры входящего номера</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d новое уведомление</item>
+        <item quantity="few">%d новых уведомления</item>
+        <item quantity="many">%d новых уведомлений</item>
+        <item quantity="other">%d нового уведомления</item>
+    </plurals>
+    <plurals name="ypay_code_challenge_get_new_code_cooldown">
+        <item quantity="one">Получить другой через %d секунду</item>
+        <item quantity="few">Получить другой через %d секунды</item>
+        <item quantity="many">Получить другой через %d секунд</item>
+        <item quantity="other">Получить другой через %d секунды</item>
+    </plurals>
+    <plurals name="ypay_offer_get_subscribe_days">
+        <item quantity="zero">Подключен бесплатно на %1$s дней,\n</item>
+        <item quantity="one">Подключен бесплатно на %1$s день,\n</item>
+        <item quantity="few">Подключен бесплатно на %1$s дня,\n</item>
+        <item quantity="many">Подключен бесплатно на %1$s дней,\n</item>
+        <item quantity="other">Подключен бесплатно на %1$s дня,\n</item>
+    </plurals>
+    <plurals name="ypay_offer_get_subscribe_even_more">
+        <item quantity="zero">Пробный период подписки\nзакончился, подключите\nза %1$s/мес и получите\n​%2$s баллов</item>
+        <item quantity="one">Пробный период подписки\nзакончился, подключите\nза %1$s/мес и получите\n​%2$s балл</item>
+        <item quantity="few">Пробный период подписки\nзакончился, подключите\nза %1$s/мес и получите\n​%2$s балла</item>
+        <item quantity="many">Пробный период подписки\nзакончился, подключите\nза %1$s/мес и получите\n​%2$s баллов</item>
+        <item quantity="other">Пробный период подписки\nзакончился, подключите\nза %1$s/мес и получите\n​%2$s балла</item>
+    </plurals>
+    <plurals name="ypay_offer_get_subscribe_more">
+        <item quantity="zero">При подписке на Яндекс Плюс —\nоформите за за %1$s/мес\nи получите ​%2$s баллов</item>
+        <item quantity="one">При подписке на Яндекс Плюс —\nоформите за за %1$s/мес\nи получите ​%2$s балл</item>
+        <item quantity="few">При подписке на Яндекс Плюс —\nоформите за за %1$s/мес\nи получите ​%2$s балла</item>
+        <item quantity="many">При подписке на Яндекс Плюс —\nоформите за за %1$s/мес\nи получите ​%2$s баллов</item>
+        <item quantity="other">При подписке на Яндекс Плюс —\nоформите за за %1$s/мес\nи получите ​%2$s балла</item>
+    </plurals>
+    <plurals name="ypay_offer_get_subscribe_points">
+        <item quantity="zero">продлите за %1$s/мес\nи получите ​%2$s баллов</item>
+        <item quantity="one">продлите за %1$s/мес\nи получите ​%2$s балл</item>
+        <item quantity="few">продлите за %1$s/мес\nи получите ​%2$s балла</item>
+        <item quantity="many">продлите за %1$s/мес\nи получите ​%2$s баллов</item>
+        <item quantity="other">продлите за %1$s/мес\nи получите ​%2$s балла</item>
+    </plurals>
+    <plurals name="ypay_offer_in_app_more_text">
+        <item quantity="zero">Следите за графиком\nплатежей и узнавайте,\nгде выгодно оформить\nновый сплит</item>
+        <item quantity="one">Следите за графиком\nплатежей и узнавайте,\nгде выгодно оформить\nновый сплит</item>
+        <item quantity="few">Следите за графиком\nплатежей и узнавайте,\nгде выгодно оформить\nновый сплит</item>
+        <item quantity="many">Следите за графиком\nплатежей и узнавайте,\nгде выгодно оформить\nновый сплит</item>
+        <item quantity="other">Следите за графиком\nплатежей и узнавайте,\nгде выгодно оформить\nновый сплит</item>
+    </plurals>
+    <plurals name="ypay_offer_in_app_text">
+        <item quantity="zero">Получайте больше баллов\nпри оплате картой Пэй.\nОткройте её в приложении</item>
+        <item quantity="one">Получайте больше баллов\nпри оплате картой Пэй.\nОткройте её в приложении</item>
+        <item quantity="few">Получайте больше баллов\nпри оплате картой Пэй.\nОткройте её в приложении</item>
+        <item quantity="many">Получайте больше баллов\nпри оплате картой Пэй.\nОткройте её в приложении</item>
+        <item quantity="other">Получайте больше баллов\nпри оплате картой Пэй.\nОткройте её в приложении</item>
+    </plurals>
+    <plurals name="ypay_offer_other_text">
+        <item quantity="zero">Дополнительно к кешбэку\nбанков при оплате вашими\nкартами. Активируйте\nв приложении</item>
+        <item quantity="one">Дополнительно к кешбэку\nбанков при оплате вашими\nкартами. Активируйте\nв приложении</item>
+        <item quantity="few">Дополнительно к кешбэку\nбанков при оплате вашими\nкартами. Активируйте\nв приложении</item>
+        <item quantity="many">Дополнительно к кешбэку\nбанков при оплате вашими\nкартами. Активируйте\nв приложении</item>
+        <item quantity="other">Дополнительно к кешбэку\nбанков при оплате вашими\nкартами. Активируйте\nв приложении</item>
+    </plurals>
+    <plurals name="ypay_plus_cashback_in_points">
+        <item quantity="zero">Кешбэк %d баллов</item>
+        <item quantity="one">Кешбэк %d балл</item>
+        <item quantity="few">Кешбэк %d балла</item>
+        <item quantity="many">Кешбэк %d баллов</item>
+        <item quantity="other">Кешбэк %d балла</item>
+    </plurals>
+    <plurals name="ypay_plus_points">
+        <item quantity="zero">%d баллов</item>
+        <item quantity="one">%d балл</item>
+        <item quantity="few">%d балла</item>
+        <item quantity="many">%d баллов</item>
+        <item quantity="other">%d балла</item>
+    </plurals>
+    <plurals name="ypay_products">
+        <item quantity="zero">%d товаров</item>
+        <item quantity="one">%d товар</item>
+        <item quantity="few">%d товара</item>
+        <item quantity="many">%d товаров</item>
+        <item quantity="other">%d товара</item>
+    </plurals>
+    <plurals name="ypay_split_options_format">
+        <item quantity="zero">%d вариантов</item>
+        <item quantity="one">ещё %d вариант</item>
+        <item quantity="few">ещё %d варианта</item>
+        <item quantity="many">ещё %d вариантов</item>
+        <item quantity="other">ещё %d варианта</item>
+    </plurals>
+    <plurals name="ypay_split_payment_announcement_common_format">
+        <item quantity="zero">ещё %d платежей</item>
+        <item quantity="one">ещё %d платеж</item>
+        <item quantity="few">ещё %d платежа</item>
+        <item quantity="many">ещё %d платежей</item>
+        <item quantity="other">ещё %d платежа</item>
+    </plurals>
+    <plurals name="ypay_split_payment_announcement_format">
+        <item quantity="zero">ещё %d платежей каждое %d число</item>
+        <item quantity="one">ещё %d платеж каждое %d число</item>
+        <item quantity="few">ещё %d платежа каждое %d число</item>
+        <item quantity="many">ещё %d платежей каждое %d число</item>
+        <item quantity="other">ещё %d платежа каждое %d число</item>
+    </plurals>
+    <plurals name="ypay_split_payment_format">
+        <item quantity="zero">%d платежей</item>
+        <item quantity="one">%d платёж</item>
+        <item quantity="few">%d платежа</item>
+        <item quantity="many">%d платежей</item>
+        <item quantity="other">%d платежа</item>
+    </plurals>
+</resources>

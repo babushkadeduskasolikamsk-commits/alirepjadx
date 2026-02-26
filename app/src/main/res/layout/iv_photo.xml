@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.alibaba.aliexpress.painter.widget.RemoteImageView
+        android:id="@+id/iv_add_photo"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_margin="@dimen/space_4dp"
+        android:src="@drawable/feedback_camera"
+        android:scaleType="centerCrop"/>
+    <ImageView
+        android:layout_gravity="right"
+        android:id="@+id/iv_delete"
+        android:visibility="gone"
+        android:layout_width="@dimen/space_20dp"
+        android:layout_height="@dimen/space_20dp"
+        android:src="@drawable/photo_delete"
+        android:scaleType="fitXY"/>
+</FrameLayout>

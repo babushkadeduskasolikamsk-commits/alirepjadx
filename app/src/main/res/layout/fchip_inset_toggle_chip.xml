@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.alibaba.felin.core.chips.FelinToggleChip xmlns:android="http://schemas.android.com/apk/res/android"
+    android:textSize="@dimen/fchip_default_textsize"
+    android:textColor="@color/fchip_default_text"
+    android:gravity="center"
+    android:background="@drawable/fchip_inset_toggle_button"
+    android:paddingLeft="12dp"
+    android:paddingRight="12dp"
+    android:layout_width="wrap_content"
+    android:layout_height="@dimen/fchip_inset_chip_height"
+    android:minWidth="50dp"
+    android:maxLines="1"
+    android:singleLine="true"
+    android:drawablePadding="4dp"/>

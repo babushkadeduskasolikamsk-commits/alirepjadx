@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <Switch
+        android:id="@+id/console_enabled_switch"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Enable console"/>
+    <Switch
+        android:id="@+id/console_enabled_on_start_switch"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Enable console on app start"/>
+    <EditText
+        android:id="@+id/service_host_edit_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Debug server host"/>
+    <EditText
+        android:id="@+id/log_host_edit_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Log server host"/>
+    <Button
+        android:id="@+id/console_default_hosts"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Default hosts"/>
+    <EditText
+        android:id="@+id/debug_id_edit_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="APlus Track Debug Id"/>
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="24dp"/>
+    <EditText
+        android:id="@+id/original_link"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Original market.wapa.taobao.com url"/>
+    <Button
+        android:id="@+id/extract_from_link"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Extract and start"/>
+</LinearLayout>

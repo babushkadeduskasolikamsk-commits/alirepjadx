@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:id="@+id/rl_menu_tel"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <TextView
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="#666666"
+        android:id="@+id/ffabs_item_tips"
+        android:background="@drawable/ffabs_bg_item_menu_tips"
+        android:paddingLeft="16dp"
+        android:paddingTop="8dp"
+        android:paddingRight="16dp"
+        android:paddingBottom="8dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="20dp"
+        android:text="home"
+        android:layout_marginEnd="20dp"/>
+    <FrameLayout
+        android:background="@android:color/transparent"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="16dp"
+        android:layout_marginEnd="16dp">
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/ffabs_item_fab"
+            android:background="@drawable/ffabs_bg_item_menu_fab_small"
+            android:padding="16dp"
+            android:layout_width="56dp"
+            android:layout_height="56dp"/>
+    </FrameLayout>
+</LinearLayout>

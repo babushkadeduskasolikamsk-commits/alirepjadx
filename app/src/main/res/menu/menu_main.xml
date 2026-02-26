@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aliexpress="http://schemas.android.com/apk/res-auto">
+    <item
+        android:icon="@drawable/ic_abc_search_md"
+        android:id="@+id/menu_search"
+        android:title="@string/menu_search"
+        aliexpress:actionViewClass="androidx.appcompat.widget.SearchView"
+        aliexpress:showAsAction="collapseActionView|ifRoom"/>
+</menu>

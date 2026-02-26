@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="add_photo_array">
+        <item>@string/add_photo_array_1</item>
+        <item>@string/add_photo_array_2</item>
+        <item>@string/add_photo_array_3</item>
+    </array>
+    <array name="app_config">
+        <item>onLine Env</item>
+        <item>Prepare Env</item>
+        <item>Test Env</item>
+        <item>Hangzhou Prepare Env</item>
+        <item>Russia Prepare Env</item>
+        <item>Germany Prepare Env</item>
+        <item>Europe Prepare Env</item>
+        <item>US Prepare Env</item>
+        <item>Test Env-AlipaySIT</item>
+        <item>Prepare little(预发小流量环境)</item>
+    </array>
+    <array name="app_debug_isolation_label_config">
+        <item>None</item>
+        <item>default-ide-project-staging1</item>
+        <item>default-ide-project-staging2</item>
+        <item>default-ide-project-staging3</item>
+        <item>default-ide-project-staging4</item>
+        <item>default-ide-project-staging5</item>
+        <item>default-ide-project-staging6</item>
+        <item>default-ide-project-staging7</item>
+        <item>default-ide-project-staging8</item>
+        <item>20191212-aone2-join-wallet</item>
+        <item>20191001-aone2-join-installment</item>
+        <item>20190627-aone2-cr-379472</item>
+        <item>20190403-aone2-join-ae-oldenv-wuyijun</item>
+        <item>20190508-aone2-join-payment</item>
+        <item>20190430-aone2-join-sirius</item>
+        <item>20200529-aone2-join-combined-delivery</item>
+        <item>default-ide-project-daily1</item>
+        <item>default-ide-project-daily2</item>
+        <item>default-ide-project-daily3</item>
+        <item>20200428-aone2-join-applets</item>
+        <item>Other</item>
+    </array>
+    <array name="band_colors">
+        <item>@color/band_color_1</item>
+        <item>@color/band_color_2</item>
+        <item>@color/band_color_3</item>
+    </array>
+    <array name="language_setting">
+        <item>@string/language_setting_01</item>
+        <item>@string/language_setting_02</item>
+    </array>
+    <array name="libverify_block_notification_names">
+        <item>@string/block_for_one_day_text</item>
+        <item>@string/block_for_one_hour_text</item>
+        <item>@string/block_for_one_minute_text</item>
+    </array>
+    <array name="libverify_block_notification_values">
+        <item>86400</item>
+        <item>3600</item>
+        <item>60</item>
+    </array>
+    <array name="localize_seller">
+        <item>@string/localize_seller_1</item>
+        <item>@string/shopcart_gloable_seller_name</item>
+        <item>@string/localize_seller_2</item>
+        <item>@string/shopcart_russian_seller_name</item>
+    </array>
+    <array name="my_coupon_frag_names">
+        <item>@string/my_coupon_frag_names_1</item>
+        <item>@string/my_coupon_frag_names_2</item>
+        <item>@string/my_coupon_frag_names_3</item>
+    </array>
+    <array name="recharge_order_status">
+        <item>@string/recharge_order_status_1</item>
+        <item>@string/recharge_order_status_2</item>
+        <item>@string/recharge_order_status_3</item>
+    </array>
+    <array name="russia_regions">
+        <item>Altai Krai:Altai Krai</item>
+        <item>Altai Republic:Altai Republic</item>
+        <item>Amur Oblast:Amur Oblast</item>
+        <item>Arkhangelsk Oblast:Arkhangelsk Oblast</item>
+        <item>Astrakhan Oblast:Astrakhan Oblast</item>
+        <item>Belgorod Oblast:Belgorod Oblast</item>
+        <item>Bryansk Oblast:Bryansk Oblast</item>
+        <item>Chelyabinsk Oblast:Chelyabinsk Oblast</item>
+        <item>Chukotka Autonomous Okrug:Chukotka Autonomous Okrug</item>
+        <item>Chuvash Republic:Chuvash Republic</item>
+        <item>Irkutsk Oblast:Irkutsk Oblast</item>
+        <item>Ivanovo Oblast:Ivanovo Oblast</item>
+        <item>Jewish Autonomous Oblast:Jewish Autonomous Oblast</item>
+        <item>Kabardino-Balkar Republic:Kabardino-Balkar Republic</item>
+        <item>Kaliningrad Oblast:Kaliningrad Oblast</item>
+        <item>Kaluga Oblast:Kaluga Oblast</item>
+        <item>Kamchatka Krai:Kamchatka Krai</item>
+        <item>Karachay-Cherkess Republic:Karachay-Cherkess Republic</item>
+        <item>Kemerovo Oblast:Kemerovo Oblast</item>
+        <item>Khabarovsk Krai:Khabarovsk Krai</item>
+        <item>Khanty-Mansi Autonomous Okrug:Khanty-Mansi Autonomous Okrug</item>
+        <item>Kirov Oblast:Kirov Oblast</item>
+        <item>Komi Republic:Komi Republic</item>
+        <item>Kostroma Oblast:Kostroma Oblast</item>
+        <item>Krasnodar Krai:Krasnodar Krai</item>
+        <item>Krasnoyarsk Krai:Krasnoyarsk Krai</item>
+        <item>Kurgan Oblast:Kurgan Oblast</item>
+        <item>Kursk Oblast:Kursk Oblast</item>
+        <item>Leningrad Oblast:Leningrad Oblast</item>
+        <item>Lipetsk Oblast:Lipetsk Oblast</item>
+        <item>Magadan Oblast:Magadan Oblast</item>
+        <item>Mari El Republic:Mari El Republic</item>
+        <item>Moscow:Moscow</item>
+        <item>Moscow Oblast:Moscow Oblast</item>
+        <item>Murmansk Oblast:Murmansk Oblast</item>
+        <item>Nenets Autonomous Okrug:Nenets Autonomous Okrug</item>
+        <item>Nizhny Novgorod Oblast:Nizhny Novgorod Oblast</item>
+        <item>Novgorod Oblast:Novgorod Oblast</item>
+        <item>Novosibirsk Oblast:Novosibirsk Oblast</item>
+        <item>Omsk Oblast:Omsk Oblast</item>
+        <item>Orenburg Oblast:Orenburg Oblast</item>
+        <item>Oryol Oblast:Oryol Oblast</item>
+        <item>Penza Oblast:Penza Oblast</item>
+        <item>Perm Krai:Perm Krai</item>
+        <item>Primorsky Krai:Primorsky Krai</item>
+        <item>Pskov Oblast:Pskov Oblast</item>
+        <item>Republic of Adygea:Republic of Adygea</item>
+        <item>Republic of Bashkortostan:Republic of Bashkortostan</item>
+        <item>Republic of Buryatia:Republic of Buryatia</item>
+        <item>Republic of Crimea:Republic of Crimea</item>
+        <item>Republic of Dagestan:Republic of Dagestan</item>
+        <item>Republic of Ingushetia:Republic of Ingushetia</item>
+        <item>Republic of Kalmykia:Republic of Kalmykia</item>
+        <item>Republic of Karelia:Republic of Karelia</item>
+        <item>Republic of Khakassia:Republic of Khakassia</item>
+        <item>Republic of Mordovia:Republic of Mordovia</item>
+        <item>Republic of North Ossetia-Alania:Republic of North Ossetia-Alania</item>
+        <item>Republic of Tatarstan:Republic of Tatarstan</item>
+        <item>Rostov Oblast:Rostov Oblast</item>
+        <item>Ryazan Oblast:Ryazan Oblast</item>
+        <item>Saint Petersburg:Saint Petersburg</item>
+        <item>Sakha Republic:Sakha Republic</item>
+        <item>Sakhalin Oblast:Sakhalin Oblast</item>
+        <item>Samara Oblast:Samara Oblast</item>
+        <item>Saratov Oblast:Saratov Oblast</item>
+        <item>Smolensk Oblast:Smolensk Oblast</item>
+        <item>Stavropol Krai:Stavropol Krai</item>
+        <item>Sverdlovsk Oblast:Sverdlovsk Oblast</item>
+        <item>Tambov Oblast:Tambov Oblast</item>
+        <item>Tomsk Oblast:Tomsk Oblast</item>
+        <item>Tula Oblast:Tula Oblast</item>
+        <item>Tuva Republic:Tuva Republic</item>
+        <item>Tver Oblast:Tver Oblast</item>
+        <item>Tyumen Oblast:Tyumen Oblast</item>
+        <item>Udmurt Republic:Udmurt Republic</item>
+        <item>Ulyanovsk Oblast:Ulyanovsk Oblast</item>
+        <item>Vladimir Oblast:Vladimir Oblast</item>
+        <item>Volgograd Oblast:Volgograd Oblast</item>
+        <item>Vologda Oblast:Vologda Oblast</item>
+        <item>Voronezh Oblast:Voronezh Oblast</item>
+        <item>Yamalo-Nenets Autonomous Okrug:Yamalo-Nenets Autonomous Okrug</item>
+        <item>Yaroslavl Oblast:Yaroslavl Oblast</item>
+        <item>Zabaykalsky Krai:Zabaykalsky Krai</item>
+    </array>
+    <array name="search_sort_arrays">
+        <item>@string/search_sort_arrays_1</item>
+        <item>@string/search_sort_arrays_2</item>
+        <item>@string/search_sort_arrays_3</item>
+        <item>@string/search_sort_arrays_4</item>
+        <item>@string/search_sort_arrays_6</item>
+    </array>
+    <array name="search_sort_shop_arrays">
+        <item>@string/search_sort_arrays_1</item>
+        <item>@string/search_sort_arrays_2</item>
+        <item>@string/search_sort_arrays_3</item>
+        <item>@string/search_sort_arrays_4</item>
+        <item>@string/search_sort_arrays_6</item>
+    </array>
+    <array name="search_sort_spu_arrays">
+        <item>@string/search_sort_arrays_1</item>
+        <item>@string/search_sort_arrays_2</item>
+        <item>@string/search_sort_arrays_3</item>
+        <item>@string/search_sort_arrays_4</item>
+    </array>
+    <array name="sg_type_value_array">
+        <item>@string/sg_type_report_bug</item>
+        <item>@string/sg_type_request_app_feature</item>
+        <item>@string/sg_type_report_order_issue</item>
+    </array>
+    <array name="xnotification_reply_choices">
+        <item>Yes</item>
+        <item>No</item>
+        <item>Maybe</item>
+    </array>
+    <array name="ypay_linear_gradient_plus_glyph">
+        <item>@color/ypay_text_plus_glyph_start</item>
+        <item>@color/ypay_text_plus_glyph_middle</item>
+        <item>@color/ypay_text_plus_glyph_end</item>
+    </array>
+</resources>

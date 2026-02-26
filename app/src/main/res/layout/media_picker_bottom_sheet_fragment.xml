@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rootContainer"
+    android:layout_width="match_parent"
+    android:layout_height="92dp"
+    android:layout_marginLeft="12dp"
+    android:layout_marginTop="8dp"
+    android:layout_marginRight="12dp"
+    android:layout_marginBottom="24dp">
+    <include
+        android:id="@+id/add_from_gallery_container"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        layout="@layout/media_picker_item_source"/>
+    <include
+        android:id="@+id/take_photo_container"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        layout="@layout/media_picker_item_source"/>
+    <include
+        android:id="@+id/add_from_files_container"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        layout="@layout/media_picker_item_source"/>
+    <androidx.constraintlayout.helper.widget.Flow
+        android:id="@+id/flow"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:constraint_referenced_ids="add_from_gallery_container,take_photo_container, add_from_files_container"
+        app:flow_horizontalGap="6dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

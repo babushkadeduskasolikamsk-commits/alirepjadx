@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="@dimen/felin_theme_list_item_edges_padding"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <TextView
+        android:textSize="@dimen/felin_theme_list_item_primary_text"
+        android:textColor="@color/felin_theme_list_item_primary_text"
+        android:id="@+id/list_primary_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/felin_theme_list_item_line_spacing"/>
+    <TextView
+        android:textSize="@dimen/felin_theme_list_item_secondary_text"
+        android:textColor="@color/felin_theme_list_item_secondary_text"
+        android:id="@+id/list_secondary_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/felin_theme_list_item_line_spacing"/>
+    <TextView
+        android:textSize="@dimen/felin_theme_list_item_secondary_text"
+        android:textColor="@color/felin_theme_list_item_tertiary_text"
+        android:id="@+id/list_tertiary_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+</LinearLayout>

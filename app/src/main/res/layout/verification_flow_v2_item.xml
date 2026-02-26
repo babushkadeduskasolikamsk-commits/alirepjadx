@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="#f3f4f5"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="12dp">
+    <com.aliexpress.aer.kernel.design.buttons.AerButton
+        android:layout_gravity="center"
+        android:id="@+id/flow_item"
+        style="@style/Widget.Aer.Button.Fresh.Secondary.Rounded.M"/>
+</FrameLayout>

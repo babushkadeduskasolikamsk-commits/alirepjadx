@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:textSize="@dimen/felin_theme_grid_list_single_line_label_text"
+    android:textColor="@color/felin_theme_grid_list_item_text"
+    android:gravity="center_vertical"
+    android:id="@+id/grid_list_label_line_1"
+    android:padding="@dimen/felin_theme_grid_list_label_padding"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"/>

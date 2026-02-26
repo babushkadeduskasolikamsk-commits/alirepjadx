@@ -1,0 +1,24 @@
+package android.taobao.windvane.config;
+
+/* loaded from: classes.dex */
+public interface WVConfigUpdateCallback {
+
+    public enum CONFIG_UPDATE_STATUS {
+        SUCCESS,
+        UPDATE_DISABLED,
+        UPDATE_CANCELED,
+        NULL_DATA,
+        ENCODING_ERROR,
+        NOT_AVAIABLE,
+        NO_VERSION,
+        UNKNOWN_ERROR,
+        UPDATE_COUNT_LIMIT,
+        NETWORK_NOT_SUPPORT
+    }
+
+    /* renamed from: a */
+    void mo953a(String str, String str2);
+
+    /* renamed from: b */
+    void mo954b(CONFIG_UPDATE_STATUS config_update_status, int i11);
+}

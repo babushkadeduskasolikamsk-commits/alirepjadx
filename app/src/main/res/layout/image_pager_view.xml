@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/riv_product_area"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.alibaba.aliexpress.painter.widget.RemoteImageViewExt
+        android:id="@+id/cover_image"
+        android:background="@color/Gray_ebebec"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="fitCenter"
+        android:layout_centerInParent="true"
+        app:fadeIn="true"
+        app:using9Png="true"/>
+</RelativeLayout>

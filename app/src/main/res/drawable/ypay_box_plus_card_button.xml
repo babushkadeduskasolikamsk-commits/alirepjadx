@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <corners android:radius="@dimen/ypay_grid_12"/>
+    <stroke
+        android:width="@dimen/ypay_grid_2"
+        android:color="@color/ypay_default_200"/>
+    <solid android:color="@color/ypay_default_50"/>
+</shape>

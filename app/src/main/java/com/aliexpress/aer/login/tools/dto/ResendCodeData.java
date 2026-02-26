@@ -1,0 +1,147 @@
+package com.aliexpress.aer.login.tools.dto;
+
+import androidx.annotation.Keep;
+import java.util.List;
+import kotlin.Metadata;
+import kotlin.jvm.internal.Intrinsics;
+import org.jetbrains.annotations.NotNull;
+import org.jetbrains.annotations.Nullable;
+
+@Keep
+@Metadata(m57990d1 = {"\u0000,\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0003\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0002\b\u0013\n\u0002\u0010\u000b\n\u0002\b\u0004\b\u0087\b\u0018\u00002\u00020\u0001B?\u0012\b\u0010\u0002\u001a\u0004\u0018\u00010\u0003\u0012\b\u0010\u0004\u001a\u0004\u0018\u00010\u0005\u0012\b\u0010\u0006\u001a\u0004\u0018\u00010\u0003\u0012\b\u0010\u0007\u001a\u0004\u0018\u00010\u0003\u0012\u000e\u0010\b\u001a\n\u0012\u0004\u0012\u00020\n\u0018\u00010\t¢\u0006\u0004\b\u000b\u0010\fJ\u0010\u0010\u0016\u001a\u0004\u0018\u00010\u0003HÆ\u0003¢\u0006\u0002\u0010\u000eJ\u000b\u0010\u0017\u001a\u0004\u0018\u00010\u0005HÆ\u0003J\u0010\u0010\u0018\u001a\u0004\u0018\u00010\u0003HÆ\u0003¢\u0006\u0002\u0010\u000eJ\u0010\u0010\u0019\u001a\u0004\u0018\u00010\u0003HÆ\u0003¢\u0006\u0002\u0010\u000eJ\u0011\u0010\u001a\u001a\n\u0012\u0004\u0012\u00020\n\u0018\u00010\tHÆ\u0003JP\u0010\u001b\u001a\u00020\u00002\n\b\u0002\u0010\u0002\u001a\u0004\u0018\u00010\u00032\n\b\u0002\u0010\u0004\u001a\u0004\u0018\u00010\u00052\n\b\u0002\u0010\u0006\u001a\u0004\u0018\u00010\u00032\n\b\u0002\u0010\u0007\u001a\u0004\u0018\u00010\u00032\u0010\b\u0002\u0010\b\u001a\n\u0012\u0004\u0012\u00020\n\u0018\u00010\tHÆ\u0001¢\u0006\u0002\u0010\u001cJ\u0013\u0010\u001d\u001a\u00020\u001e2\b\u0010\u001f\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010 \u001a\u00020\u0003HÖ\u0001J\t\u0010!\u001a\u00020\u0005HÖ\u0001R\u0015\u0010\u0002\u001a\u0004\u0018\u00010\u0003¢\u0006\n\n\u0002\u0010\u000f\u001a\u0004\b\r\u0010\u000eR\u0013\u0010\u0004\u001a\u0004\u0018\u00010\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u0010\u0010\u0011R\u0015\u0010\u0006\u001a\u0004\u0018\u00010\u0003¢\u0006\n\n\u0002\u0010\u000f\u001a\u0004\b\u0012\u0010\u000eR\u0015\u0010\u0007\u001a\u0004\u0018\u00010\u0003¢\u0006\n\n\u0002\u0010\u000f\u001a\u0004\b\u0013\u0010\u000eR\u0019\u0010\b\u001a\n\u0012\u0004\u0012\u00020\n\u0018\u00010\t¢\u0006\b\n\u0000\u001a\u0004\b\u0014\u0010\u0015¨\u0006\""}, m57991d2 = {"Lcom/aliexpress/aer/login/tools/dto/ResendCodeData;", "", "resendIntervalSec", "", "nextResendTime", "", "attempt", "maxAttempts", "resendChannels", "", "Lcom/aliexpress/aer/login/tools/dto/VerificationChannel;", "<init>", "(Ljava/lang/Integer;Ljava/lang/String;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/util/List;)V", "getResendIntervalSec", "()Ljava/lang/Integer;", "Ljava/lang/Integer;", "getNextResendTime", "()Ljava/lang/String;", "getAttempt", "getMaxAttempts", "getResendChannels", "()Ljava/util/List;", "component1", "component2", "component3", "component4", "component5", "copy", "(Ljava/lang/Integer;Ljava/lang/String;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/util/List;)Lcom/aliexpress/aer/login/tools/dto/ResendCodeData;", "equals", "", "other", "hashCode", "toString", "module-login-tools_release"}, m57992k = 1, m57993mv = {2, 1, 0}, m57995xi = 48)
+/* loaded from: classes4.dex */
+public final /* data */ class ResendCodeData {
+
+    @Nullable
+    private final Integer attempt;
+
+    @Nullable
+    private final Integer maxAttempts;
+
+    @Nullable
+    private final String nextResendTime;
+
+    @Nullable
+    private final List<VerificationChannel> resendChannels;
+
+    @Nullable
+    private final Integer resendIntervalSec;
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public ResendCodeData(@Nullable Integer num, @Nullable String str, @Nullable Integer num2, @Nullable Integer num3, @Nullable List<? extends VerificationChannel> list) {
+        this.resendIntervalSec = num;
+        this.nextResendTime = str;
+        this.attempt = num2;
+        this.maxAttempts = num3;
+        this.resendChannels = list;
+    }
+
+    public static /* synthetic */ ResendCodeData copy$default(ResendCodeData resendCodeData, Integer num, String str, Integer num2, Integer num3, List list, int i11, Object obj) {
+        if ((i11 & 1) != 0) {
+            num = resendCodeData.resendIntervalSec;
+        }
+        if ((i11 & 2) != 0) {
+            str = resendCodeData.nextResendTime;
+        }
+        if ((i11 & 4) != 0) {
+            num2 = resendCodeData.attempt;
+        }
+        if ((i11 & 8) != 0) {
+            num3 = resendCodeData.maxAttempts;
+        }
+        if ((i11 & 16) != 0) {
+            list = resendCodeData.resendChannels;
+        }
+        List list2 = list;
+        Integer num4 = num2;
+        return resendCodeData.copy(num, str, num4, num3, list2);
+    }
+
+    @Nullable
+    /* renamed from: component1, reason: from getter */
+    public final Integer getResendIntervalSec() {
+        return this.resendIntervalSec;
+    }
+
+    @Nullable
+    /* renamed from: component2, reason: from getter */
+    public final String getNextResendTime() {
+        return this.nextResendTime;
+    }
+
+    @Nullable
+    /* renamed from: component3, reason: from getter */
+    public final Integer getAttempt() {
+        return this.attempt;
+    }
+
+    @Nullable
+    /* renamed from: component4, reason: from getter */
+    public final Integer getMaxAttempts() {
+        return this.maxAttempts;
+    }
+
+    @Nullable
+    public final List<VerificationChannel> component5() {
+        return this.resendChannels;
+    }
+
+    @NotNull
+    public final ResendCodeData copy(@Nullable Integer resendIntervalSec, @Nullable String nextResendTime, @Nullable Integer attempt, @Nullable Integer maxAttempts, @Nullable List<? extends VerificationChannel> resendChannels) {
+        return new ResendCodeData(resendIntervalSec, nextResendTime, attempt, maxAttempts, resendChannels);
+    }
+
+    public boolean equals(@Nullable Object other) {
+        if (this == other) {
+            return true;
+        }
+        if (!(other instanceof ResendCodeData)) {
+            return false;
+        }
+        ResendCodeData resendCodeData = (ResendCodeData) other;
+        return Intrinsics.areEqual(this.resendIntervalSec, resendCodeData.resendIntervalSec) && Intrinsics.areEqual(this.nextResendTime, resendCodeData.nextResendTime) && Intrinsics.areEqual(this.attempt, resendCodeData.attempt) && Intrinsics.areEqual(this.maxAttempts, resendCodeData.maxAttempts) && Intrinsics.areEqual(this.resendChannels, resendCodeData.resendChannels);
+    }
+
+    @Nullable
+    public final Integer getAttempt() {
+        return this.attempt;
+    }
+
+    @Nullable
+    public final Integer getMaxAttempts() {
+        return this.maxAttempts;
+    }
+
+    @Nullable
+    public final String getNextResendTime() {
+        return this.nextResendTime;
+    }
+
+    @Nullable
+    public final List<VerificationChannel> getResendChannels() {
+        return this.resendChannels;
+    }
+
+    @Nullable
+    public final Integer getResendIntervalSec() {
+        return this.resendIntervalSec;
+    }
+
+    public int hashCode() {
+        Integer num = this.resendIntervalSec;
+        int iHashCode = (num == null ? 0 : num.hashCode()) * 31;
+        String str = this.nextResendTime;
+        int iHashCode2 = (iHashCode + (str == null ? 0 : str.hashCode())) * 31;
+        Integer num2 = this.attempt;
+        int iHashCode3 = (iHashCode2 + (num2 == null ? 0 : num2.hashCode())) * 31;
+        Integer num3 = this.maxAttempts;
+        int iHashCode4 = (iHashCode3 + (num3 == null ? 0 : num3.hashCode())) * 31;
+        List<VerificationChannel> list = this.resendChannels;
+        return iHashCode4 + (list != null ? list.hashCode() : 0);
+    }
+
+    @NotNull
+    public String toString() {
+        return "ResendCodeData(resendIntervalSec=" + this.resendIntervalSec + ", nextResendTime=" + this.nextResendTime + ", attempt=" + this.attempt + ", maxAttempts=" + this.maxAttempts + ", resendChannels=" + this.resendChannels + ")";
+    }
+}

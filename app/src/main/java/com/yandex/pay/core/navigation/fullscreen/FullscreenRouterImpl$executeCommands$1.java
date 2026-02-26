@@ -1,0 +1,48 @@
+package com.yandex.pay.core.navigation.fullscreen;
+
+import java.util.List;
+import kotlin.Metadata;
+import kotlin.ResultKt;
+import kotlin.Unit;
+import kotlin.coroutines.Continuation;
+import kotlin.coroutines.intrinsics.IntrinsicsKt;
+import kotlin.coroutines.jvm.internal.DebugMetadata;
+import kotlin.coroutines.jvm.internal.SuspendLambda;
+import kotlin.jvm.functions.Function2;
+import kotlinx.coroutines.InterfaceC18448n0;
+
+@Metadata(m57990d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\b\u0002\u0010\u0002\u001a\u00020\u0001*\u00020\u0000H\n¢\u0006\u0004\b\u0002\u0010\u0003"}, m57991d2 = {"Lkotlinx/coroutines/n0;", "", "<anonymous>", "(Lkotlinx/coroutines/n0;)V"}, m57992k = 3, m57993mv = {2, 0, 0})
+@DebugMetadata(m58028c = "com.yandex.pay.core.navigation.fullscreen.FullscreenRouterImpl$executeCommands$1", m58029f = "FullscreenRouterImpl.kt", m58030i = {}, m58031l = {}, m58032m = "invokeSuspend", m58033n = {}, m58034s = {})
+/* loaded from: classes4.dex */
+final class FullscreenRouterImpl$executeCommands$1 extends SuspendLambda implements Function2<InterfaceC18448n0, Continuation<? super Unit>, Object> {
+    final /* synthetic */ List<Object> $commands;
+    int label;
+    final /* synthetic */ AbstractC13500a this$0;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public FullscreenRouterImpl$executeCommands$1(AbstractC13500a abstractC13500a, List<Object> list, Continuation<? super FullscreenRouterImpl$executeCommands$1> continuation) {
+        super(2, continuation);
+        this.$commands = list;
+    }
+
+    @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+    public final Continuation<Unit> create(Object obj, Continuation<?> continuation) {
+        return new FullscreenRouterImpl$executeCommands$1(null, this.$commands, continuation);
+    }
+
+    @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+    public final Object invokeSuspend(Object obj) {
+        IntrinsicsKt.getCOROUTINE_SUSPENDED();
+        if (this.label != 0) {
+            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+        }
+        ResultKt.throwOnFailure(obj);
+        AbstractC13500a.m48019a(null, this.$commands);
+        return Unit.INSTANCE;
+    }
+
+    @Override // kotlin.jvm.functions.Function2
+    public final Object invoke(InterfaceC18448n0 interfaceC18448n0, Continuation<? super Unit> continuation) {
+        return ((FullscreenRouterImpl$executeCommands$1) create(interfaceC18448n0, continuation)).invokeSuspend(Unit.INSTANCE);
+    }
+}

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aliexpress="http://schemas.android.com/apk/res-auto">
+    <group android:id="@+id/product_list_menu_group">
+        <item
+            android:icon="@drawable/ic_search_search_white"
+            android:id="@+id/menu_search"
+            android:title="@string/menu_search"
+            aliexpress:actionViewClass="androidx.appcompat.widget.SearchView"
+            aliexpress:showAsAction="collapseActionView|always"/>
+        <item
+            android:icon="@drawable/ic_camera_white"
+            android:id="@+id/menu_take_photo"
+            android:tint="@color/white"
+            android:title="@string/ue_take_photo"
+            aliexpress:showAsAction="always"/>
+        <item
+            android:id="@+id/menu_shopcart"
+            android:title="@string/menu_shopcart"
+            aliexpress:actionLayout="@layout/mib_menu_action_item_badge"
+            aliexpress:showAsAction="always"/>
+        <item
+            android:icon="@drawable/menu_moreoverflow_normal_holo_light"
+            android:id="@+id/menu_overflow"
+            android:title="@string/more_more"
+            aliexpress:showAsAction="always"/>
+    </group>
+</menu>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <stroke
+        android:width="3dp"
+        android:color="?attr/interactiveOutlinedBorderError"/>
+    <corners android:radius="@dimen/aer_input_large_corner_radius"/>
+</shape>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="120dp"
+    android:width="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <path
+        android:fillColor="#000000"
+        android:pathData="M90 55V35C90 18.43 76.57 5 60 5C43.43 5 30 18.43 30 35V55H10V90C10 98.25 16.75 105 25 105H95C103.25 105 110 98.25 110 90V55H90ZM67.0251 95H52.97L55.9149 84.1101C52.4349 82.5501 50 79.06 50 75C50 69.48 54.48 65 60 65C65.52 65 70 69.48 70 75C70 79.06 67.5649 82.5501 64.0799 84.1101L67.0251 95ZM75 55H45V35C45 26.73 51.73 20 60 20C68.27 20 75 26.73 75 35V55Z"/>
+</vector>

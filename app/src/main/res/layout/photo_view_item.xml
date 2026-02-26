@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.aliexpress.aer.module.reviews.gallery.p080ui.zoom.ZoomImageView
+        android:id="@+id/zoom_view"
+        android:background="@color/transparent"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:setPlaceholder="false"/>
+    <ImageView
+        android:layout_gravity="center"
+        android:id="@+id/refresh_button"
+        android:visibility="gone"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:scaleType="center"
+        app:srcCompat="@drawable/ic_refresh"/>
+    <com.aliexpress.aer.kernel.design.progress.CircularProgressView
+        android:layout_gravity="center"
+        android:id="@+id/progress"
+        android:layout_width="34dp"
+        android:layout_height="34dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="16dp"
+        app:progressCircleRadius="9dp"
+        app:progressCircleStrokeWidth="7dp"
+        style="@style/Widget.Aer.Loader.Fresh"/>
+</FrameLayout>

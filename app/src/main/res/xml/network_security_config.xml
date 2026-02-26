@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system"/>
+        </trust-anchors>
+    </base-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">ae01.alicdn.com
+        </domain>
+        <domain includeSubdomains="true">sc01.alicdn.com
+        </domain>
+        <domain includeSubdomains="true">awt.alibaba-inc.com
+        </domain>
+        <domain includeSubdomains="true">skyline.search.alibaba-inc.com
+        </domain>
+        <domain includeSubdomains="true">acs.m.taobao.com
+        </domain>
+        <domain includeSubdomains="false">mobileid.megafon.ru
+        </domain>
+        <domain includeSubdomains="false">idgw.mobileid.mts.ru
+        </domain>
+        <domain includeSubdomains="false">he-mc.tele2.ru
+        </domain>
+        <domain includeSubdomains="false">quiz.tele2.ru
+        </domain>
+        <domain includeSubdomains="false">m-c.tele2.ru
+        </domain>
+    </domain-config>
+</network-security-config>

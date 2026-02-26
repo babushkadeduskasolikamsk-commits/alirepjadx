@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:height="52dp"
+    android:width="53dp"
+    android:viewportWidth="53"
+    android:viewportHeight="52">
+    <group
+        android:name="spinner"
+        android:pivotX="26.5"
+        android:pivotY="26">
+        <path
+            android:fillColor="#fc4714"
+            android:pathData="M48.118,11.555C50.975,15.831 52.5,20.858 52.5,26H48.5C48.5,13.85 38.65,4 26.5,4C14.35,4 4.5,13.85 4.5,26C4.5,38.15 14.35,48 26.5,48V52C21.358,52 16.331,50.475 12.055,47.618C7.78,44.761 4.447,40.701 2.479,35.95C1.187,32.83 0.521,29.505 0.5,26.162C0.5,26.108 0.5,26.054 0.5,26C0.5,25.94 0.5,25.881 0.501,25.821C0.512,24.185 0.677,22.547 1,20.928C2.003,15.884 4.479,11.251 8.115,7.615C11.751,3.979 16.384,1.503 21.428,0.5C23.047,0.177 24.685,0.012 26.321,0.001C26.381,0 26.44,0 26.5,0C26.554,0 26.608,0 26.662,0C30.005,0.021 33.33,0.687 36.45,1.979C41.201,3.947 45.261,7.28 48.118,11.555Z"
+            android:fillType="evenOdd"/>
+    </group>
+</vector>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aliexpress="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/menu_custom"
+        android:visible="false"
+        aliexpress:actionLayout="@layout/custom_menu_layout"
+        aliexpress:showAsAction="always"/>
+</menu>

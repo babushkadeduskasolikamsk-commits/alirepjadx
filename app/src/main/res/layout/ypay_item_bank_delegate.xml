@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/ypayItemBankContainerRoot"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:minHeight="@dimen/ypay_grid_72">
+    <ImageView
+        android:id="@+id/ypayItemBankArrow"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="@dimen/ypay_grid_16"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/ypay_ic_arrow"/>
+    <ImageView
+        android:id="@+id/ypayItemBankLogo"
+        android:layout_width="@dimen/ypay_grid_32"
+        android:layout_height="@dimen/ypay_grid_32"
+        android:src="@drawable/ypay_ic_bank_gray_circle"
+        android:layout_marginStart="@dimen/ypay_grid_16"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="@dimen/ypay_match_constraints"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/ypay_grid_12"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/ypayItemBankArrow"
+        app:layout_constraintStart_toEndOf="@+id/ypayItemBankLogo"
+        app:layout_constraintTop_toTopOf="parent">
+        <TextView
+            android:textAppearance="@style/YPayTextAppearance.Text.S.Medium"
+            android:id="@+id/ypayItemBankTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"/>
+        <TextView
+            android:id="@+id/ypayItemBankSubtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/ypay_payment_with_confirmation"
+            android:layout_weight="1"/>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

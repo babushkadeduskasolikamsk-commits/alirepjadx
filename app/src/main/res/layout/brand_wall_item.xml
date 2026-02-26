@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <View
+        android:id="@+id/v_paddingleft"
+        android:layout_width="@dimen/productList_header_h_space"
+        android:layout_height="@dimen/space_16dp"/>
+    <RelativeLayout
+        android:id="@+id/rl_wallitem"
+        android:layout_width="66dp"
+        android:layout_height="30dp">
+        <com.alibaba.aliexpress.painter.widget.RemoteImageView
+            android:id="@+id/ri_brand_wall"
+            android:layout_width="48dp"
+            android:layout_height="24dp"
+            android:scaleType="fitXY"
+            android:layout_centerInParent="true"/>
+    </RelativeLayout>
+    <View
+        android:id="@+id/v_paddingright"
+        android:layout_width="@dimen/productList_header_h_space"
+        android:layout_height="@dimen/space_16dp"/>
+</LinearLayout>

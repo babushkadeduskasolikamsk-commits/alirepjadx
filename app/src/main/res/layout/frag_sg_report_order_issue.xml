@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:custom="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:paddingLeft="@dimen/space_16dp"
+    android:paddingRight="@dimen/space_16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <TextView
+        android:textSize="@dimen/text_size_14"
+        android:textColor="@color/black_3a3e4a"
+        android:paddingTop="@dimen/space_24dp"
+        android:paddingBottom="@dimen/space_24dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/sg_report_order_issue_content"/>
+    <com.aliexpress.module.suggestion.widget.SgProgressbarBtn
+        android:id="@+id/btn_go_to_order"
+        android:layout_width="match_parent"
+        custom:btnText="@string/sg_report_order_issue_go_to_order"
+        style="@style/MainButtonAccent"/>
+</LinearLayout>

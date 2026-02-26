@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="64dp"
+    android:layout_height="64dp">
+    <ImageView
+        android:layout_gravity="center"
+        android:id="@+id/refresh_button"
+        android:visibility="gone"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:scaleType="center"
+        app:srcCompat="@drawable/ic_refresh"/>
+    <com.aliexpress.aer.kernel.design.progress.CircularProgressView
+        android:layout_gravity="center"
+        android:id="@+id/progress"
+        style="@style/Widget.Aer.Loader.Fresh.L"/>
+</FrameLayout>

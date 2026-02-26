@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:theme="@style/Theme.Aer.Fresh"
+    android:layout_gravity="center"
+    android:background="@drawable/profile_image_bg"
+    android:layout_width="@dimen/tab_icon_size"
+    android:layout_height="@dimen/tab_icon_size"
+    android:layout_marginBottom="7dp">
+    <ImageView
+        android:layout_gravity="center"
+        android:id="@+id/profile_image"
+        android:layout_width="22dp"
+        android:layout_height="22dp"/>
+</FrameLayout>

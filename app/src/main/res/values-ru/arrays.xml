@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="russia_regions">
+        <item>Алтайский край:Altai Krai</item>
+        <item>Амурская область:Amur Oblast</item>
+        <item>Архангельская область:Arkhangelsk Oblast</item>
+        <item>Астраханская область:Astrakhan Oblast</item>
+        <item>Белгородская область:Belgorod Oblast</item>
+        <item>Брянская область:Bryansk Oblast</item>
+        <item>Владимирская область:Vladimir Oblast</item>
+        <item>Волгоградская область:Volgograd Oblast</item>
+        <item>Вологодская область:Vologda Oblast</item>
+        <item>Воронежская область:Voronezh Oblast</item>
+        <item>Еврейская автономная область:Jewish Autonomous Oblast</item>
+        <item>Забайкальский край:Zabaykalsky Krai</item>
+        <item>Ивановская область:Ivanovo Oblast</item>
+        <item>Иркутская область:Irkutsk Oblast</item>
+        <item>Кабардино-Балкарская Республика:Kabardino-Balkar Republic</item>
+        <item>Калининградская область:Kaliningrad Oblast</item>
+        <item>Калужская область:Kaluga Oblast</item>
+        <item>Камчатский край:Kamchatka Krai</item>
+        <item>Карачаево-Черкесская Республика:Karachay-Cherkess Republic</item>
+        <item>Кемеровская область:Kemerovo Oblast</item>
+        <item>Кировская область:Kirov Oblast</item>
+        <item>Костромская область:Kostroma Oblast</item>
+        <item>Краснодарский край:Krasnodar Krai</item>
+        <item>Красноярский край:Krasnoyarsk Krai</item>
+        <item>Курганская область:Kurgan Oblast</item>
+        <item>Курская область:Kursk Oblast</item>
+        <item>Ленинградская область:Leningrad Oblast</item>
+        <item>Липецкая область:Lipetsk Oblast</item>
+        <item>Магаданская область:Magadan Oblast</item>
+        <item>Москва:Moscow</item>
+        <item>Московская область:Moscow Oblast</item>
+        <item>Мурманская область:Murmansk Oblast</item>
+        <item>Ненецкий автономный округ:Nenets Autonomous Okrug</item>
+        <item>Нижегородская область:Nizhny Novgorod Oblast</item>
+        <item>Новгородская область:Novgorod Oblast</item>
+        <item>Новосибирская область:Novosibirsk Oblast</item>
+        <item>Омская область:Omsk Oblast</item>
+        <item>Оренбургская область:Orenburg Oblast</item>
+        <item>Орловская область:Oryol Oblast</item>
+        <item>Пензенская область:Penza Oblast</item>
+        <item>Пермский край:Perm Krai</item>
+        <item>Приморский край:Primorsky Krai</item>
+        <item>Псковская область:Pskov Oblast</item>
+        <item>Республика Адыгея:Republic of Adygea</item>
+        <item>Республика Алтай:Altai Republic</item>
+        <item>Республика Башкортостан:Republic of Bashkortostan</item>
+        <item>Республика Бурятия:Republic of Buryatia</item>
+        <item>Республика Дагестан:Republic of Dagestan</item>
+        <item>Республика Ингушетия:Republic of Ingushetia</item>
+        <item>Республика Калмыкия:Republic of Kalmykia</item>
+        <item>Республика Карелия:Republic of Karelia</item>
+        <item>Республика Коми:Komi Republic</item>
+        <item>Республика Крым:Republic of Crimea</item>
+        <item>Республика Марий Эл:Mari El Republic</item>
+        <item>Республика Мордовия:Republic of Mordovia</item>
+        <item>Республика Саха:Sakha Republic</item>
+        <item>Республика Северная Осетия-Алания:Republic of North Ossetia-Alania</item>
+        <item>Республика Татарстан:Republic of Tatarstan</item>
+        <item>Республика Тыва:Tuva Republic</item>
+        <item>Республика Хакасия:Republic of Khakassia</item>
+        <item>Ростовская область:Rostov Oblast</item>
+        <item>Рязанская область:Ryazan Oblast</item>
+        <item>Самарская область:Samara Oblast</item>
+        <item>Санкт-Петербург:Saint Petersburg</item>
+        <item>Саратовская область:Saratov Oblast</item>
+        <item>Сахалинская область:Sakhalin Oblast</item>
+        <item>Свердловская область:Sverdlovsk Oblast</item>
+        <item>Смоленская область:Smolensk Oblast</item>
+        <item>Ставропольский край:Stavropol Krai</item>
+        <item>Тамбовская область:Tambov Oblast</item>
+        <item>Тверская область:Tver Oblast</item>
+        <item>Томская область:Tomsk Oblast</item>
+        <item>Тульская область:Tula Oblast</item>
+        <item>Тюменская область:Tyumen Oblast</item>
+        <item>Удмуртская Республика:Udmurt Republic</item>
+        <item>Ульяновская область:Ulyanovsk Oblast</item>
+        <item>Хабаровский край:Khabarovsk Krai</item>
+        <item>Ханты-Мансийский автономный округ:Khanty-Mansi Autonomous Okrug</item>
+        <item>Челябинская область:Chelyabinsk Oblast</item>
+        <item>Чеченская Республика:Chechen Republic</item>
+        <item>Чувашская Республика:Chuvash Republic</item>
+        <item>Чукотский автономный округ:Chukotka Autonomous Okrug</item>
+        <item>Ямало-Ненецкий автономный округ:Yamalo-Nenets Autonomous Okrug</item>
+        <item>Ярославская область:Yaroslavl Oblast</item>
+    </array>
+</resources>

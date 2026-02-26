@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.alibaba.felin.optional.dialog.MDRootLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:dlg_reduce_padding_no_title_no_buttons="false">
+    <include layout="@layout/dlg_stub_titleframe"/>
+    <LinearLayout
+        android:orientation="vertical"
+        android:paddingLeft="@dimen/dlg_dialog_frame_margin"
+        android:paddingTop="@dimen/dlg_content_padding_top"
+        android:paddingRight="@dimen/dlg_dialog_frame_margin"
+        android:paddingBottom="@dimen/dlg_content_padding_bottom"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+        <TextView
+            android:textSize="@dimen/dlg_content_textsize"
+            android:layout_gravity="center_horizontal"
+            android:id="@+id/content"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="2dp"
+            android:layout_marginTop="4dp"
+            android:layout_marginRight="2dp"
+            android:layout_marginBottom="12dp"
+            android:fontFamily="sans-serif"/>
+        <EditText
+            android:textSize="@dimen/dlg_content_textsize"
+            android:id="@android:id/input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+        <TextView
+            android:textSize="12sp"
+            android:textColor="#b0b2b7"
+            android:gravity="end"
+            android:id="@+id/input_count"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+    <include layout="@layout/dlg_stub_actionbuttons"/>
+</com.alibaba.felin.optional.dialog.MDRootLayout>

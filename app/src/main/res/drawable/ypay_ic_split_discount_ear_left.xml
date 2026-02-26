@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="24dp"
+    android:width="8dp"
+    android:viewportWidth="8"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="@color/ypay_color_4_200"
+        android:pathData="M8,0C7.548,0.044 6.767,0.323 6.49,0.5C4.765,1.517 2.129,4.78 2.129,12C2.129,14.141 1.208,16.956 0.255,19.293C-0.583,21.347 0.726,24 2.961,24H8V0Z"/>
+</vector>

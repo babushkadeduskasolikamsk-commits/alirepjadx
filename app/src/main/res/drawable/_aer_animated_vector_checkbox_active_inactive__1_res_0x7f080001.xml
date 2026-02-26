@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<objectAnimator xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:interpolator="@android:interpolator/accelerate_decelerate"
+    android:duration="@android:integer/config_shortAnimTime"
+    android:valueFrom="@color/aer_deep_orange_500"
+    android:valueTo="@color/aer_gray_200"
+    android:valueType="intType"
+    android:propertyName="strokeColor"/>

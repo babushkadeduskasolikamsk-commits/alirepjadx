@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:paddingTop="@dimen/felin_theme_grid_list_label_padding"
+    android:paddingBottom="@dimen/felin_theme_grid_list_label_padding"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <ImageView
+        android:id="@+id/grid_list_label_icon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/felin_theme_grid_list_label_padding"
+        android:layout_marginRight="@dimen/felin_theme_grid_list_label_padding"
+        android:layout_alignParentRight="true"
+        android:layout_centerVertical="true"
+        android:layout_marginStart="@dimen/felin_theme_grid_list_label_padding"
+        android:layout_marginEnd="@dimen/felin_theme_grid_list_label_padding"
+        android:layout_alignParentEnd="true"/>
+    <TextView
+        android:textSize="@dimen/felin_theme_grid_list_single_line_label_text"
+        android:textColor="@color/felin_theme_grid_list_item_text"
+        android:id="@+id/grid_list_label_line_1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/felin_theme_grid_list_label_padding"
+        android:layout_toLeftOf="@+id/grid_list_label_icon"
+        android:layout_centerVertical="true"
+        android:layout_marginStart="@dimen/felin_theme_grid_list_label_padding"
+        android:layout_toStartOf="@+id/grid_list_label_icon"/>
+</RelativeLayout>

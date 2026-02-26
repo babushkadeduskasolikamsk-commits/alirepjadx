@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/loader_layout"
+    android:background="@color/white"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <androidx.appcompat.widget.AppCompatImageView
+        android:layout_gravity="end|top"
+        android:id="@+id/close_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:src="@drawable/reviews_ic_close"/>
+    <com.aliexpress.aer.kernel.design.progress.CircularProgressView
+        android:layout_gravity="center"
+        android:id="@+id/progress_bar"
+        android:layout_width="34dp"
+        android:layout_height="34dp"
+        app:progressCircleRadius="9dp"
+        app:progressCircleStrokeWidth="7dp"
+        style="@style/Widget.Aer.Loader.Fresh"/>
+    <com.aliexpress.aer.kernel.design.errorviews.ErrorScreenView
+        android:layout_gravity="center"
+        android:id="@+id/error_message_container"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:errorType="noNetwork"/>
+</FrameLayout>

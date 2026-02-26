@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.alibaba.felin.optional.dialog.MDButton
+        android:id="@+id/buttonDefaultNeutral"
+        style="@style/DlgActionButton.Text"/>
+    <com.alibaba.felin.optional.dialog.MDButton
+        android:id="@+id/buttonDefaultNegative"
+        style="@style/DlgActionButton.Text"/>
+    <com.alibaba.felin.optional.dialog.MDButton
+        android:id="@+id/buttonDefaultPositive"
+        style="@style/DlgActionButton.Text"/>
+</merge>

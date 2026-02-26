@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="48dp"
+    android:width="191dp"
+    android:viewportWidth="191"
+    android:viewportHeight="48">
+    <group>
+        <clip-path android:pathData="M16 0H175C183.837 0 191 7.16344 191 16V32C191 40.8366 183.837 48 175 48H16C7.16344 48 0 40.8366 0 32V16C0 7.16344 7.16344 0 16 0Z"/>
+        <path
+            android:fillColor="@color/ypay_background_primary"
+            android:pathData="M0 0V48H191V0"/>
+    </group>
+</vector>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:theme="@style/Theme.Aer"
+    android:id="@+id/editContainer"
+    android:background="@drawable/aer_sliding_et_bg_normal"
+    android:layout_width="match_parent"
+    android:layout_height="56dp">
+    <TextView
+        android:textAppearance="@style/TextAppearance.Aer.Body.M"
+        android:textColor="?attr/staticContentSecondary"
+        android:id="@+id/hintText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/aer_input_margin_left"
+        android:layout_marginEnd="@dimen/aer_input_margin_right"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/rightIcon"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <com.aliexpress.aer.kernel.design.input.EditText
+        android:textAppearance="@style/TextAppearance.Aer.Body.M"
+        android:textColor="?attr/staticContentPrimary"
+        android:id="@+id/editText"
+        android:background="@null"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:lines="1"
+        android:singleLine="true"
+        android:layout_marginStart="@dimen/aer_input_margin_left"
+        android:layout_marginEnd="@dimen/aer_input_margin_right"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/rightIcon"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <com.alibaba.aliexpress.painter.widget.RemoteImageView
+        android:id="@+id/rightIcon"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="@dimen/aer_input_right_icon_margin_right"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <include layout="@layout/ll_loading_error"/>
+    <com.alibaba.felin.core.refresh.PagerOptimizeSwipeRefreshLayout
+        android:orientation="vertical"
+        android:id="@+id/psrl_webview"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+            <include layout="@layout/component_webview_frag_title"/>
+            <android.taobao.windvane.extra.p020uc.WVUCWebView
+                android:id="@+id/pull_refresh_webview"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"/>
+            <com.alibaba.felin.core.progress.horizontal.HorizonProgressBar xmlns:app="http://schemas.android.com/apk/res-auto"
+                android:layout_gravity="top"
+                android:id="@+id/indeterminate_horizontal_progress_toolbar"
+                android:background="#ebebec"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:indeterminate="false"
+                app:mpb_showPathway="false"
+                style="@style/Widget.MaterialProgressBar.ProgressBar.Horizontal.NoPadding"/>
+        </FrameLayout>
+    </com.alibaba.felin.core.refresh.PagerOptimizeSwipeRefreshLayout>
+</LinearLayout>

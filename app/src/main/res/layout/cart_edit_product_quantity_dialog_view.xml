@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center"
+    android:paddingLeft="@dimen/dlg_dialog_frame_margin"
+    android:paddingRight="@dimen/dlg_dialog_frame_margin"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingStart="@dimen/dlg_dialog_frame_margin"
+    android:paddingEnd="@dimen/dlg_dialog_frame_margin">
+    <EditText
+        android:textSize="@dimen/text_size_16"
+        android:textColor="@color/black_222222"
+        android:id="@+id/et_dialog_quantity"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:singleLine="true"
+        android:maxLength="6"
+        android:inputType="number"
+        android:imeOptions="actionDone"/>
+    <TextView
+        android:textColor="@color/gray_666666"
+        android:id="@+id/tv_max_limit_tip"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_8dp"
+        android:layout_below="@+id/et_dialog_quantity"/>
+</RelativeLayout>

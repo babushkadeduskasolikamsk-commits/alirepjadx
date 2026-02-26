@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/frag_webview_title"
+    android:background="@color/white"
+    android:visibility="gone"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/space_44dp">
+    <ImageView
+        android:id="@+id/frag_btn_close"
+        android:background="@drawable/ic_close"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/space_16dp"
+        android:layout_alignParentLeft="true"
+        android:layout_centerVertical="true"
+        android:layout_marginStart="@dimen/space_16dp"
+        android:layout_alignParentStart="true"/>
+    <TextView
+        android:textSize="@dimen/text_size_17"
+        android:textColor="@color/black"
+        android:id="@+id/frag_title_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:maxLines="1"
+        android:layout_toRightOf="@+id/frag_btn_close"
+        android:layout_centerInParent="true"
+        android:fontFamily="@font/inter_regular"
+        android:layout_toEndOf="@+id/frag_btn_close"/>
+</RelativeLayout>

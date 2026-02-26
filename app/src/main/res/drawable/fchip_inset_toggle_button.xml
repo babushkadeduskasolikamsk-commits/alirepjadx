@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/fchip_toggle_button"
+    android:insetLeft="@dimen/fchip_inset"
+    android:insetRight="@dimen/fchip_inset"
+    android:insetTop="@dimen/fchip_inset"
+    android:insetBottom="@dimen/fchip_inset"/>

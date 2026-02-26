@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:paddingLeft="14dp"
+    android:paddingRight="14dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_marginBottom="14dp"
+    android:paddingStart="14dp"
+    android:paddingEnd="14dp">
+    <Button
+        android:layout_gravity="center_vertical"
+        android:id="@+id/bt_after_sales"
+        android:layout_width="match_parent"
+        android:text="@string/after_sales_service_btn"
+        style="@style/MainButtonPassive"/>
+</LinearLayout>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <drawable name="default_menu_item_background">@drawable/droppy_list_item_selector</drawable>
+    <drawable name="default_menu_separator_background">@drawable/droppy_separator_background</drawable>
+    <drawable name="default_popup_background">@drawable/droppy_bt_bg_popupmenu</drawable>
+    <drawable name="drawable_home_window_background">#fafafa</drawable>
+    <drawable name="drawable_home_window_background_V7">#f5f5f5</drawable>
+    <drawable name="drawable_window_background">#ebebec</drawable>
+    <drawable name="gray_898b92">#898b92</drawable>
+    <drawable name="material_ic_keyboard_arrow_next_black_24dp">@drawable/material_ic_keyboard_arrow_right_black_24dp</drawable>
+    <drawable name="material_ic_keyboard_arrow_previous_black_24dp">@drawable/material_ic_keyboard_arrow_left_black_24dp</drawable>
+    <drawable name="notification_template_icon_bg">#3333b5e5</drawable>
+    <drawable name="notification_template_icon_low_bg">#0cffffff</drawable>
+    <drawable name="red_f44336">#f44336</drawable>
+    <drawable name="white_ffffff">#ffffff</drawable>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <objectAnimator
+        android:interpolator="@android:anim/linear_interpolator"
+        android:duration="1000"
+        android:repeatCount="infinite"
+        android:valueFrom="-112"
+        android:valueTo="112"
+        android:valueType="floatType"
+        android:propertyName="translateX"/>
+</set>

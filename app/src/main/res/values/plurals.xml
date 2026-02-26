@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="days_plurals">
+        <item quantity="zero">%d дней</item>
+        <item quantity="one">%d день</item>
+        <item quantity="few">%d дня</item>
+        <item quantity="many">%d дней</item>
+        <item quantity="other">%d дней</item>
+    </plurals>
+    <plurals name="moduleMemberAccountCommon_verification_callTitle">
+        <item quantity="one">Enter the last %1$d digit of the incoming number</item>
+        <item quantity="other">Enter the last %1$d digits of the incoming number</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d new notification</item>
+        <item quantity="other">%d new notifications</item>
+    </plurals>
+    <plurals name="ypay_code_challenge_get_new_code_cooldown">
+        <item quantity="one">Get another one in %d seconds</item>
+        <item quantity="other">Get another one in %d seconds</item>
+    </plurals>
+    <plurals name="ypay_offer_get_subscribe_days">
+        <item quantity="zero">Connected for free for %1$s days,\n</item>
+        <item quantity="one">Connected for free for %1$s day,\n</item>
+        <item quantity="few">Connected for free for %1$s days,\n</item>
+        <item quantity="many">Connected for free for %1$s days,\n</item>
+        <item quantity="other">Connected for free for %1$s days,\n</item>
+    </plurals>
+    <plurals name="ypay_offer_get_subscribe_even_more">
+        <item quantity="zero">Subscription trial period\nhas ended, connect\nfor %1$s/month and get\n​%2$s points</item>
+        <item quantity="one">Subscription trial period\nhas ended, connect\nfor %1$s/month and get\n​%2$s point</item>
+        <item quantity="few">Subscription trial period\nhas ended, connect\nfor %1$s/month and get\n​%2$s points</item>
+        <item quantity="many">Subscription trial period\nhas ended, connect\nfor %1$s/month and get\n​%2$s points</item>
+        <item quantity="other">Subscription trial period\nhas ended, connect\nfor %1$s/month and get\n​%2$s points</item>
+    </plurals>
+    <plurals name="ypay_offer_get_subscribe_more">
+        <item quantity="zero">When subscribing to Yandex Plus —\nregister for %1$s/month\nand get ​%2$s points</item>
+        <item quantity="one">When subscribing to Yandex Plus —\nregister for %1$s/month\nand get ​%2$s point</item>
+        <item quantity="few">When subscribing to Yandex Plus —\nregister for %1$s/month\nand get ​%2$s points</item>
+        <item quantity="many">When subscribing to Yandex Plus —\nregister for %1$s/month\nand get ​%2$s points</item>
+        <item quantity="other">When subscribing to Yandex Plus —\nregister for %1$s/month\nand get ​%2$s points</item>
+    </plurals>
+    <plurals name="ypay_offer_get_subscribe_points">
+        <item quantity="zero">for %1$s/month\nand get ​%2$s points</item>
+        <item quantity="one">for %1$s/month\nand get ​%2$s point</item>
+        <item quantity="few">for %1$s/month\nand get ​%2$s points</item>
+        <item quantity="many">for %1$s/month\nand get ​%2$s points</item>
+        <item quantity="other">for %1$s/month\nand get ​%2$s points</item>
+    </plurals>
+    <plurals name="ypay_offer_in_app_more_text">
+        <item quantity="zero">Follow the payment schedule and find out where it is profitable to apply for a new split</item>
+        <item quantity="one">Follow the payment schedule and find out where it is profitable to apply for a new split</item>
+        <item quantity="few">Follow the payment schedule and find out where it is profitable to apply for a new split</item>
+        <item quantity="many">Follow the payment schedule and find out where it is profitable to apply for a new split</item>
+        <item quantity="other">Follow the payment schedule and find out where it is profitable to apply for a new split</item>
+    </plurals>
+    <plurals name="ypay_offer_in_app_text">
+        <item quantity="zero">Get more points\nwhen paying with a Pay card.\nOpen it in the app</item>
+        <item quantity="one">Get more point\nwhen paying with a Pay card.\nOpen it in the app</item>
+        <item quantity="few">Get more points\nwhen paying with a Pay card.\nOpen it in the app</item>
+        <item quantity="many">Get more points\nwhen paying with a Pay card.\nOpen it in the app</item>
+        <item quantity="other">Get more points\nwhen paying with a Pay card.\nOpen it in the app</item>
+    </plurals>
+    <plurals name="ypay_offer_other_text">
+        <item quantity="zero">In addition to cashbackbanks when paying with yourcards. Activatein the application</item>
+        <item quantity="one">In addition to cashbackbanks when paying with yourcards. Activatein the application</item>
+        <item quantity="few">In addition to cashbackbanks when paying with yourcards. Activatein the application</item>
+        <item quantity="many">In addition to cashbackbanks when paying with yourcards. Activatein the application</item>
+        <item quantity="other">In addition to cashbackbanks when paying with yourcards. Activatein the application</item>
+    </plurals>
+    <plurals name="ypay_plus_cashback_in_points">
+        <item quantity="zero">Cashback %d points</item>
+        <item quantity="one">Cashback %d point</item>
+        <item quantity="few">Cashback %d points</item>
+        <item quantity="many">Cashback %d points</item>
+        <item quantity="other">Cashback %d points</item>
+    </plurals>
+    <plurals name="ypay_plus_points">
+        <item quantity="zero">%d points</item>
+        <item quantity="one">%d point</item>
+        <item quantity="few">%d points</item>
+        <item quantity="many">%d points</item>
+        <item quantity="other">%d points</item>
+    </plurals>
+    <plurals name="ypay_products">
+        <item quantity="zero">%d products</item>
+        <item quantity="one">%d product</item>
+        <item quantity="few">%d products</item>
+        <item quantity="many">%d products</item>
+        <item quantity="other">%d products</item>
+    </plurals>
+    <plurals name="ypay_split_options_format">
+        <item quantity="zero">%d options</item>
+        <item quantity="one">%d more option</item>
+        <item quantity="few">%d more options</item>
+        <item quantity="many">%d more options</item>
+        <item quantity="other">%d more options</item>
+    </plurals>
+    <plurals name="ypay_split_payment_announcement_common_format">
+        <item quantity="zero">%d payments</item>
+        <item quantity="one">%d payment</item>
+        <item quantity="few">%d payments</item>
+        <item quantity="many">%d payments</item>
+        <item quantity="other">%d payments</item>
+    </plurals>
+    <plurals name="ypay_split_payment_announcement_format">
+        <item quantity="zero">%d payments every %d day of the month</item>
+        <item quantity="one">%d payments every %d day of the month</item>
+        <item quantity="few">%d payments every %d day of the month</item>
+        <item quantity="many">%d payments every %d day of the month</item>
+        <item quantity="other">%d payments every %d day of the month</item>
+    </plurals>
+    <plurals name="ypay_split_payment_format">
+        <item quantity="zero">%d payments</item>
+        <item quantity="one">%d payment</item>
+        <item quantity="few">%d payments</item>
+        <item quantity="many">%d payments</item>
+        <item quantity="other">%d payments</item>
+    </plurals>
+</resources>

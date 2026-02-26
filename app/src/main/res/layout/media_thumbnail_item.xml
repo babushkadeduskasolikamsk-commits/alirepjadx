@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="74dp"
+    android:layout_height="74dp">
+    <com.alibaba.aliexpress.painter.widget.RemoteImageView
+        android:layout_gravity="center"
+        android:id="@+id/thumbnail_item"
+        android:background="@drawable/thumbnail_background"
+        android:layout_width="66dp"
+        android:layout_height="66dp"
+        android:scaleType="centerCrop"
+        android:outlineProvider="background"
+        app:setPlaceholder="false"/>
+    <ImageView
+        android:layout_gravity="center"
+        android:id="@+id/refresh_button"
+        android:visibility="gone"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:scaleType="center"
+        app:srcCompat="@drawable/ic_refresh"/>
+    <com.aliexpress.aer.kernel.design.progress.CircularProgressView
+        android:layout_gravity="center"
+        android:id="@+id/progress"
+        style="@style/Widget.Aer.Loader.Fresh.L"/>
+    <View
+        android:id="@+id/thumbnail_selected_overlay"
+        android:background="@drawable/selected_media_thumbnail_background"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+</FrameLayout>

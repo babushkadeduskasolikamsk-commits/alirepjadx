@@ -1,0 +1,20 @@
+package com.fusion.annotations;
+
+import java.lang.annotation.ElementType;
+import java.lang.annotation.Retention;
+import java.lang.annotation.RetentionPolicy;
+import java.lang.annotation.Target;
+import kotlin.Metadata;
+import kotlin.RequiresOptIn;
+import kotlin.annotation.AnnotationRetention;
+import kotlin.annotation.AnnotationTarget;
+
+@Target({ElementType.TYPE, ElementType.METHOD})
+@Metadata(m57990d1 = {"\u0000\n\n\u0002\u0018\u0002\n\u0002\u0010\u001b\n\u0000\b\u0087\u0002\u0018\u00002\u00020\u0001B\u0000¨\u0006\u0002"}, m57991d2 = {"Lcom/fusion/annotations/ExperimentalApi;", "", "fusion-annotations_release"}, m57992k = 1, m57993mv = {1, 9, 0}, m57995xi = 48)
+@RequiresOptIn(message = "This API does not designed for public usage and can be removed at any release!")
+@kotlin.annotation.Target(allowedTargets = {AnnotationTarget.CLASS, AnnotationTarget.FUNCTION, AnnotationTarget.PROPERTY})
+@Retention(RetentionPolicy.CLASS)
+@kotlin.annotation.Retention(AnnotationRetention.BINARY)
+/* loaded from: classes4.dex */
+public @interface ExperimentalApi {
+}

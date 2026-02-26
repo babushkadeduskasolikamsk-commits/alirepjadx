@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:theme="@style/Theme.Aer.Fresh"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:orientation="vertical"
+        android:id="@+id/button_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+    <com.aliexpress.aer.kernel.design.progress.CircularProgressView
+        android:layout_gravity="center"
+        android:id="@+id/progress_bar"
+        app:layout_constraintTop_toTopOf="parent"
+        style="@style/Widget.Aer.Loader.Fresh.L"/>
+    <TextView
+        android:textAppearance="@style/TextAppearance.Aer.Fresh.Body.S.Regular.16"
+        android:textColor="?attr/textSecondary"
+        android:gravity="center"
+        android:id="@+id/timer_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/moduleMemberAccountCommon_confirmCode_requestCodeAgainTimerButtonText"/>
+</merge>

@@ -1,0 +1,119 @@
+package com.bumptech.glide.load.model;
+
+import androidx.annotation.NonNull;
+import com.bumptech.glide.Priority;
+import com.bumptech.glide.load.DataSource;
+import com.bumptech.glide.load.data.InterfaceC8316d;
+import com.bumptech.glide.load.model.ModelLoader;
+import java.io.ByteArrayInputStream;
+import java.io.InputStream;
+import java.nio.ByteBuffer;
+import p197ev.C14301e;
+import sv.C21642d;
+
+/* loaded from: classes4.dex */
+public class ByteArrayLoader<Data> implements ModelLoader<byte[], Data> {
+    private final Converter<Data> converter;
+
+    /* loaded from: classes.dex */
+    public static class ByteBufferFactory implements ModelLoaderFactory<byte[], ByteBuffer> {
+        @Override // com.bumptech.glide.load.model.ModelLoaderFactory
+        @NonNull
+        public ModelLoader<byte[], ByteBuffer> build(@NonNull MultiModelLoaderFactory multiModelLoaderFactory) {
+            return new ByteArrayLoader(new Converter<ByteBuffer>() { // from class: com.bumptech.glide.load.model.ByteArrayLoader.ByteBufferFactory.1
+                @Override // com.bumptech.glide.load.model.ByteArrayLoader.Converter
+                public Class<ByteBuffer> getDataClass() {
+                    return ByteBuffer.class;
+                }
+
+                @Override // com.bumptech.glide.load.model.ByteArrayLoader.Converter
+                public ByteBuffer convert(byte[] bArr) {
+                    return ByteBuffer.wrap(bArr);
+                }
+            });
+        }
+
+        @Override // com.bumptech.glide.load.model.ModelLoaderFactory
+        public void teardown() {
+        }
+    }
+
+    public interface Converter<Data> {
+        Data convert(byte[] bArr);
+
+        Class<Data> getDataClass();
+    }
+
+    public static class Fetcher<Data> implements InterfaceC8316d {
+        private final Converter<Data> converter;
+        private final byte[] model;
+
+        public Fetcher(byte[] bArr, Converter<Data> converter) {
+            this.model = bArr;
+            this.converter = converter;
+        }
+
+        @Override // com.bumptech.glide.load.data.InterfaceC8316d
+        public void cancel() {
+        }
+
+        @Override // com.bumptech.glide.load.data.InterfaceC8316d
+        public void cleanup() {
+        }
+
+        @Override // com.bumptech.glide.load.data.InterfaceC8316d
+        @NonNull
+        public Class<Data> getDataClass() {
+            return this.converter.getDataClass();
+        }
+
+        @Override // com.bumptech.glide.load.data.InterfaceC8316d
+        @NonNull
+        public DataSource getDataSource() {
+            return DataSource.LOCAL;
+        }
+
+        @Override // com.bumptech.glide.load.data.InterfaceC8316d
+        public void loadData(@NonNull Priority priority, @NonNull InterfaceC8316d.a aVar) {
+            aVar.onDataReady(this.converter.convert(this.model));
+        }
+    }
+
+    /* loaded from: classes.dex */
+    public static class StreamFactory implements ModelLoaderFactory<byte[], InputStream> {
+        @Override // com.bumptech.glide.load.model.ModelLoaderFactory
+        @NonNull
+        public ModelLoader<byte[], InputStream> build(@NonNull MultiModelLoaderFactory multiModelLoaderFactory) {
+            return new ByteArrayLoader(new Converter<InputStream>() { // from class: com.bumptech.glide.load.model.ByteArrayLoader.StreamFactory.1
+                @Override // com.bumptech.glide.load.model.ByteArrayLoader.Converter
+                public Class<InputStream> getDataClass() {
+                    return InputStream.class;
+                }
+
+                /* JADX WARN: Can't rename method to resolve collision */
+                @Override // com.bumptech.glide.load.model.ByteArrayLoader.Converter
+                public InputStream convert(byte[] bArr) {
+                    return new ByteArrayInputStream(bArr);
+                }
+            });
+        }
+
+        @Override // com.bumptech.glide.load.model.ModelLoaderFactory
+        public void teardown() {
+        }
+    }
+
+    public ByteArrayLoader(Converter<Data> converter) {
+        this.converter = converter;
+    }
+
+    @Override // com.bumptech.glide.load.model.ModelLoader
+    public boolean handles(@NonNull byte[] bArr) {
+        return true;
+    }
+
+    @Override // com.bumptech.glide.load.model.ModelLoader
+    public ModelLoader.LoadData<Data> buildLoadData(@NonNull byte[] bArr, int i11, int i12, @NonNull C14301e c14301e) {
+        return new ModelLoader.LoadData<>(new C21642d(bArr), new Fetcher(bArr, this.converter));
+    }
+}

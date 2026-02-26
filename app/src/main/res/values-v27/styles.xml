@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="@style/BaseAppTheme.V27">
+    </style>
+    <style name="AppTheme.Launcher" parent="@style/AppTheme.Launcher.V27.Base">
+    </style>
+    <style name="AppTheme.Launcher.V27.Base" parent="@style/AppTheme.Launcher.V23.Base">
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+    <style name="Base.Theme.SplashScreen" parent="@style/Base.v27.Theme.SplashScreen">
+    </style>
+    <style name="Base.Theme.SplashScreen.Light" parent="@style/Base.v27.Theme.SplashScreen.Light">
+    </style>
+    <style name="Base.v27.Theme.SplashScreen" parent="@style/Base.v21.Theme.SplashScreen">
+        <item name="android:windowLayoutInDisplayCutoutMode">1</item>
+    </style>
+    <style name="Base.v27.Theme.SplashScreen.Light" parent="@style/Base.v21.Theme.SplashScreen.Light">
+        <item name="android:windowLayoutInDisplayCutoutMode">1</item>
+    </style>
+    <style name="BaseAppTheme.V27" parent="@style/BaseAppTheme.V23">
+        <item name="android:navigationBarColor">@color/white</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+    <style name="Theme.Aer.Fresh.NoActionBar.Light" parent="@style/Theme.Aer.Fresh.NoActionBar.Light.Base.V27">
+    </style>
+    <style name="Theme.Aer.Fresh.NoActionBar.Light.Base.V27" parent="@style/Theme.Aer.Fresh.NoActionBar.Light.Base.V23">
+        <item name="android:navigationBarColor">@color/aer_white</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+    <style name="Theme.Aer.NoActionBar.Light" parent="@style/Theme.Aer.NoActionBar.Light.Base.V27">
+    </style>
+    <style name="Theme.Aer.NoActionBar.Light.Base.V27" parent="@style/Theme.Aer.NoActionBar.Light.Base.V23">
+        <item name="android:navigationBarColor">@color/aer_white</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+    <style name="Theme.Fresh.App" parent="@style/Theme.Fresh.App.V27">
+    </style>
+    <style name="Theme.Fresh.App.V27" parent="@style/Theme.Fresh.App.V23">
+        <item name="android:navigationBarColor">@color/white</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>

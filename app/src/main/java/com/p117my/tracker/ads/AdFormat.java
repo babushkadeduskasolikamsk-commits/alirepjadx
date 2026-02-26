@@ -1,0 +1,13 @@
+package com.p117my.tracker.ads;
+
+import java.lang.annotation.Retention;
+import java.lang.annotation.RetentionPolicy;
+
+@Retention(RetentionPolicy.SOURCE)
+/* loaded from: classes5.dex */
+public @interface AdFormat {
+    public static final String BANNER = "banner";
+    public static final String INTERSTITIAL = "interstitial";
+    public static final String NATIVE = "native";
+    public static final String REWARDED = "rewarded";
+}

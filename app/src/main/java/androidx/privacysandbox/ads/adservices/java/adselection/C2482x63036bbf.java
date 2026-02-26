@@ -1,0 +1,59 @@
+package androidx.privacysandbox.ads.adservices.java.adselection;
+
+import androidx.privacysandbox.ads.adservices.adselection.AbstractC2458c;
+import androidx.privacysandbox.ads.adservices.adselection.AbstractC2465j;
+import androidx.privacysandbox.ads.adservices.adselection.C2464i;
+import androidx.privacysandbox.ads.adservices.java.adselection.AbstractC2486a;
+import kotlin.Metadata;
+import kotlin.ResultKt;
+import kotlin.Unit;
+import kotlin.coroutines.Continuation;
+import kotlin.coroutines.intrinsics.IntrinsicsKt;
+import kotlin.coroutines.jvm.internal.DebugMetadata;
+import kotlin.coroutines.jvm.internal.SuspendLambda;
+import kotlin.jvm.functions.Function2;
+import kotlin.jvm.internal.Intrinsics;
+import kotlinx.coroutines.InterfaceC18448n0;
+
+@Metadata(m57990d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0002\u001a\u00020\u0001*\u00020\u0000H\u008a@¢\u0006\u0004\b\u0002\u0010\u0003"}, m57991d2 = {"Lkotlinx/coroutines/n0;", "Landroidx/privacysandbox/ads/adservices/adselection/i;", "<anonymous>", "(Lkotlinx/coroutines/n0;)Landroidx/privacysandbox/ads/adservices/adselection/i;"}, m57992k = 3, m57993mv = {1, 8, 0})
+@DebugMetadata(m58028c = "androidx.privacysandbox.ads.adservices.java.adselection.AdSelectionManagerFutures$Api33Ext4JavaImpl$getAdSelectionDataAsync$1", m58029f = "AdSelectionManagerFutures.kt", m58030i = {}, m58031l = {361}, m58032m = "invokeSuspend", m58033n = {}, m58034s = {})
+/* renamed from: androidx.privacysandbox.ads.adservices.java.adselection.AdSelectionManagerFutures$Api33Ext4JavaImpl$getAdSelectionDataAsync$1 */
+/* loaded from: classes3.dex */
+final class C2482x63036bbf extends SuspendLambda implements Function2<InterfaceC18448n0, Continuation<? super C2464i>, Object> {
+    final /* synthetic */ AbstractC2465j $getAdSelectionDataRequest;
+    int label;
+    final /* synthetic */ AbstractC2486a.a this$0;
+
+    public C2482x63036bbf(AbstractC2486a.a aVar, AbstractC2465j abstractC2465j, Continuation<? super C2482x63036bbf> continuation) {
+        super(2, continuation);
+    }
+
+    @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+    public final Continuation<Unit> create(Object obj, Continuation<?> continuation) {
+        return new C2482x63036bbf(null, null, continuation);
+    }
+
+    @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+    public final Object invokeSuspend(Object obj) {
+        Object coroutine_suspended = IntrinsicsKt.getCOROUTINE_SUSPENDED();
+        int i11 = this.label;
+        if (i11 != 0) {
+            if (i11 != 1) {
+                throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+            }
+            ResultKt.throwOnFailure(obj);
+            return obj;
+        }
+        ResultKt.throwOnFailure(obj);
+        AbstractC2458c abstractC2458cM11515a = AbstractC2486a.a.m11515a(null);
+        Intrinsics.checkNotNull(abstractC2458cM11515a);
+        this.label = 1;
+        Object objMo11478a = abstractC2458cM11515a.mo11478a(null, this);
+        return objMo11478a == coroutine_suspended ? coroutine_suspended : objMo11478a;
+    }
+
+    @Override // kotlin.jvm.functions.Function2
+    public final Object invoke(InterfaceC18448n0 interfaceC18448n0, Continuation<? super C2464i> continuation) {
+        return ((C2482x63036bbf) create(interfaceC18448n0, continuation)).invokeSuspend(Unit.INSTANCE);
+    }
+}

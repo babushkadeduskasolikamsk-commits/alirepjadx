@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" android:drawable="@drawable/aer_ic_checkbox_inactive">
+    <target
+        android:name="tick"
+        android:animation="@drawable/_aer_animated_vector_checkbox_active_inactive__0_res_0x7f080000"/>
+    <target
+        android:name="circle"
+        android:animation="@drawable/_aer_animated_vector_checkbox_active_inactive__1_res_0x7f080001"/>
+</animated-vector>

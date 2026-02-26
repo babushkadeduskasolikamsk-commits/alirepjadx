@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/ypaySplitImageContainerRoot"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <ImageView
+        android:id="@+id/ypaySplitImageLeftEar"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:scaleType="fitXY"
+        android:layout_weight="0"
+        app:srcCompat="@drawable/ypay_ic_split_discount_ear_left"/>
+    <androidx.appcompat.widget.AppCompatTextView
+        android:theme="@style/YPayTextAppearance.Text.XS.Bold"
+        android:textColor="@color/ypay_text_primary"
+        android:gravity="center"
+        android:id="@+id/ypaySplitDiscountText"
+        android:background="@color/ypay_color_4_200"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:includeFontPadding="false"
+        android:layout_weight="1"
+        android:textIsSelectable="false"
+        android:textAllCaps="false"
+        android:textAlignment="gravity"/>
+    <ImageView
+        android:id="@+id/ypaySplitImageRightEar"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:scaleType="fitXY"
+        android:layout_weight="0"
+        app:srcCompat="@drawable/ypay_ic_split_discount_ear_right"/>
+</LinearLayout>

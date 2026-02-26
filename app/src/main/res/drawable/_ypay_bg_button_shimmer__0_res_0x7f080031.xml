@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:height="56dp"
+    android:width="112dp"
+    android:viewportWidth="112"
+    android:viewportHeight="56">
+    <group android:name="group">
+        <path
+            android:fillColor="@drawable/_ypay_bg_button_shimmer__1_res_0x7f080032"
+            android:pathData="M56,56l0,-56l56,-0l0,56z"
+            android:strokeAlpha="0.65"
+            android:fillAlpha="0.65"/>
+        <path
+            android:fillColor="@drawable/_ypay_bg_button_shimmer__2_res_0x7f080033"
+            android:pathData="M56,56l-0,-56l-56,-0l-0,56z"
+            android:strokeAlpha="0.65"
+            android:fillAlpha="0.65"/>
+    </group>
+</vector>

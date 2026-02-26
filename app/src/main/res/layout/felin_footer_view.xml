@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:layout_gravity="center"
+    android:id="@+id/footer_layout"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <com.alibaba.felin.core.progress.CircularProgressBar
+        android:layout_gravity="center"
+        android:id="@+id/footer_progressBar"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginTop="2dp"
+        android:layout_marginBottom="2dp"
+        android:indeterminate="true"
+        app:cpb_colors="@array/band_colors"/>
+    <ImageView
+        android:layout_gravity="center"
+        android:id="@+id/iv_click_to_refresh"
+        android:background="@drawable/felin_selectable_item_background_general"
+        android:visibility="gone"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@drawable/felin_ic_list_load_more"/>
+</merge>

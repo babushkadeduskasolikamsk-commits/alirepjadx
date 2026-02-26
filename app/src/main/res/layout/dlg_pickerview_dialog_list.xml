@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.alibaba.felin.optional.dialog.MDRootLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:id="@+id/titleFrame"
+        android:background="#ff7043"
+        android:paddingLeft="@dimen/dlg_dialog_frame_margin"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dlg_dialog_pickerview_height">
+        <TextView
+            android:textSize="@dimen/dlg_bigtitle_textsize"
+            android:id="@+id/title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <FrameLayout
+            android:id="@+id/contentListViewFrame"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <com.alibaba.felin.optional.dialog.PickerListView
+                android:scrollbarStyle="outsideOverlay"
+                android:id="@+id/contentListView"
+                android:paddingTop="@dimen/dlg_content_padding_top"
+                android:paddingBottom="@dimen/dlg_content_padding_bottom"
+                android:clipToPadding="false"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:divider="@null"
+                android:dividerHeight="0dp"/>
+        </FrameLayout>
+    </LinearLayout>
+    <include layout="@layout/dlg_stub_actionbuttons"/>
+</com.alibaba.felin.optional.dialog.MDRootLayout>

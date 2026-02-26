@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:layout_gravity="center"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <ImageView
+        android:id="@+id/iv_error_icon"
+        android:layout_width="112dp"
+        android:layout_height="112dp"
+        android:src="@drawable/csfl_error_icon"
+        android:tint="#808080"/>
+    <TextView
+        android:textSize="15sp"
+        android:textColor="#808080"
+        android:gravity="center"
+        android:id="@+id/tv_text_error"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/text_error"/>
+    <androidx.appcompat.widget.AppCompatButton
+        android:textColor="#ffffffff"
+        android:id="@+id/bt_error_refresh"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Try again"
+        app:backgroundTint="#ff4444"/>
+</LinearLayout>

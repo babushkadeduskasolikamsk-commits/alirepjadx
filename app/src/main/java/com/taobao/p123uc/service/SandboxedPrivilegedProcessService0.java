@@ -1,0 +1,23 @@
+package com.taobao.p123uc.service;
+
+import android.content.Intent;
+import android.os.IBinder;
+import com.p125uc.sandboxExport.SandboxedProcessService;
+
+/* loaded from: classes5.dex */
+public class SandboxedPrivilegedProcessService0 extends SandboxedProcessService {
+    @Override // com.p125uc.sandboxExport.SandboxedProcessService, android.app.Service
+    public IBinder onBind(Intent intent) {
+        return super.onBind(intent);
+    }
+
+    @Override // com.p125uc.sandboxExport.SandboxedProcessService, android.app.Service
+    public void onCreate() {
+        super.onCreate();
+    }
+
+    @Override // com.p125uc.sandboxExport.SandboxedProcessService, android.app.Service
+    public void onDestroy() {
+        super.onDestroy();
+    }
+}

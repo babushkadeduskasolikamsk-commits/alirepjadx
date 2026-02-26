@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <Switch
+        android:id="@+id/console_enabled_switch"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Enable console"/>
+    <Switch
+        android:id="@+id/console_enabled_on_start_switch"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Enable console on app start"/>
+    <Switch
+        android:id="@+id/enable_analytics_counter"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Enable analytics counter"/>
+    <TextView
+        android:id="@+id/analytics_counter_result"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+    <TextView
+        android:id="@+id/analytics_duplicates_count"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+    <EditText
+        android:id="@+id/console_host_edit_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Console host"/>
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <Button
+            android:id="@+id/console_local"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Local (deprecated)"
+            android:layout_weight="1"/>
+        <Button
+            android:id="@+id/console_dev"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Dev"
+            android:layout_weight="1"/>
+    </LinearLayout>
+    <EditText
+        android:id="@+id/console_id_edit_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Console id"/>
+</LinearLayout>

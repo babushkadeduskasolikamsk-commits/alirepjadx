@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.flexbox.FlexboxLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:theme="@style/Theme.Aer"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    app:flexDirection="row"
+    app:flexWrap="wrap">
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="4dp"
+        android:layout_marginEnd="4dp">
+        <TextView
+            android:textAppearance="@style/TextAppearance.Aer.Price.L"
+            android:id="@+id/priceText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="2dp"/>
+        <TextView
+            android:textAppearance="@style/TextAppearance.Aer.Price.L"
+            android:textSize="14sp"
+            android:gravity="top"
+            android:id="@+id/priceCurrencyText"
+            android:paddingTop="2dp"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"/>
+    </LinearLayout>
+    <TextView
+        android:textAppearance="@style/TextAppearance.Aer.Price.S"
+        android:textColor="@color/aer_gray_900_64"
+        android:gravity="bottom"
+        android:id="@+id/priceWithoutDiscountText"
+        android:paddingBottom="4dp"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="2dp"
+        android:fontFamily="@font/inter_regular"/>
+</com.google.android.flexbox.FlexboxLayout>

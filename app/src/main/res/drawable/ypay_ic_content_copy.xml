@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="16dp"
+    android:width="17dp"
+    android:viewportWidth="17"
+    android:viewportHeight="16">
+    <path
+        android:fillColor="@color/ypay_default_900"
+        android:pathData="M4.5,2C4.5,2.552 4.948,3 5.5,3H13C13.276,3 13.5,3.224 13.5,3.5V10.997C13.5,11.55 13.948,11.997 14.5,11.997C15.052,11.997 15.5,11.55 15.5,10.997V3.5C15.5,2.119 14.381,1 13,1H5.5C4.948,1 4.5,1.448 4.5,2ZM3,4H11C11.828,4 12.5,4.672 12.5,5.5V13.5C12.5,14.328 11.828,15 11,15H3C2.172,15 1.5,14.328 1.5,13.5V5.5C1.5,4.672 2.172,4 3,4ZM3.5,6V13H10.5V6H3.5Z"
+        android:fillAlpha="0.3"/>
+</vector>

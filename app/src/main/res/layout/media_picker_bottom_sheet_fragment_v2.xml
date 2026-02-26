@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rootContainerV2"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <TextView
+        android:id="@+id/takePhoto"
+        android:background="@drawable/media_picker_bottom_sheet_fragment_v2_items_shape"
+        android:padding="16dp"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/mobile_static_photoskit_imagepicker_camera_v2"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        style="@style/TextAppearance.Aer.Fresh.Body.Button.M.Medium"/>
+    <TextView
+        android:id="@+id/selectFromGallery"
+        android:background="@drawable/media_picker_bottom_sheet_fragment_v2_items_shape"
+        android:padding="16dp"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="@string/mobile_static_photoskit_imagepicker_galery_v2"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/takePhoto"
+        style="@style/TextAppearance.Aer.Fresh.Body.Button.M.Medium"/>
+    <TextView
+        android:id="@+id/selectFromFiles"
+        android:background="@drawable/media_picker_bottom_sheet_fragment_v2_items_shape"
+        android:padding="16dp"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="@string/mobile_static_photoskit_imagepicker_files_v2"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/selectFromGallery"
+        style="@style/TextAppearance.Aer.Fresh.Body.Button.M.Medium"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

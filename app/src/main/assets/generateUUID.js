@@ -1,0 +1,1 @@
+window.generateUUID=()=>{let x=(new Date).getTime(),e=performance&&performance.now&&1e3*performance.now()||0;return"xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g,r=>{let t=16*Math.random();return x>0?(t=(x+t)%16|0,x=Math.floor(x/16)):(t=(e+t)%16|0,e=Math.floor(e/16)),("x"==r?t:7&t|8).toString(16)})};

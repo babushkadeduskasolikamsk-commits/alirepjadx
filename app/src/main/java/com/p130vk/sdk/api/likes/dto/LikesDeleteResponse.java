@@ -1,0 +1,55 @@
+package com.p130vk.sdk.api.likes.dto;
+
+import com.google.gson.annotations.SerializedName;
+import kotlin.Metadata;
+import org.jetbrains.annotations.NotNull;
+import org.jetbrains.annotations.Nullable;
+
+@Metadata(m57990d1 = {"\u0000 \n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0002\b\u0006\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\b\u0086\b\u0018\u00002\u00020\u0001B\r\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0002\u0010\u0004J\t\u0010\u0007\u001a\u00020\u0003HÆ\u0003J\u0013\u0010\b\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u0003HÆ\u0001J\u0013\u0010\t\u001a\u00020\n2\b\u0010\u000b\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\f\u001a\u00020\u0003HÖ\u0001J\t\u0010\r\u001a\u00020\u000eHÖ\u0001R\u0016\u0010\u0002\u001a\u00020\u00038\u0006X\u0087\u0004¢\u0006\b\n\u0000\u001a\u0004\b\u0005\u0010\u0006¨\u0006\u000f"}, m57991d2 = {"Lcom/vk/sdk/api/likes/dto/LikesDeleteResponse;", "", "likes", "", "(I)V", "getLikes", "()I", "component1", "copy", "equals", "", "other", "hashCode", "toString", "", "api_release"}, m57992k = 1, m57993mv = {1, 6, 0}, m57995xi = 48)
+/* loaded from: classes5.dex */
+public final /* data */ class LikesDeleteResponse {
+
+    @SerializedName("likes")
+    private final int likes;
+
+    public LikesDeleteResponse(int i11) {
+        this.likes = i11;
+    }
+
+    public static /* synthetic */ LikesDeleteResponse copy$default(LikesDeleteResponse likesDeleteResponse, int i11, int i12, Object obj) {
+        if ((i12 & 1) != 0) {
+            i11 = likesDeleteResponse.likes;
+        }
+        return likesDeleteResponse.copy(i11);
+    }
+
+    /* renamed from: component1, reason: from getter */
+    public final int getLikes() {
+        return this.likes;
+    }
+
+    @NotNull
+    public final LikesDeleteResponse copy(int likes) {
+        return new LikesDeleteResponse(likes);
+    }
+
+    public boolean equals(@Nullable Object other) {
+        if (this == other) {
+            return true;
+        }
+        return (other instanceof LikesDeleteResponse) && this.likes == ((LikesDeleteResponse) other).likes;
+    }
+
+    public final int getLikes() {
+        return this.likes;
+    }
+
+    public int hashCode() {
+        return this.likes;
+    }
+
+    @NotNull
+    public String toString() {
+        return "LikesDeleteResponse(likes=" + this.likes + ")";
+    }
+}

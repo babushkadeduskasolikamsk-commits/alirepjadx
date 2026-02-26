@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="oval">
+    <size
+        android:height="@dimen/felin_theme_list_multi_line_item_avatar"
+        android:width="@dimen/felin_theme_list_multi_line_item_avatar"/>
+    <solid android:color="@color/felin_theme_icon_dark_38"/>
+</shape>

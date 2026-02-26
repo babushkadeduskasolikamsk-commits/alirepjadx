@@ -1,0 +1,24 @@
+package bv;
+
+import java.lang.reflect.ParameterizedType;
+import java.lang.reflect.Type;
+
+/* renamed from: bv.a */
+/* loaded from: classes4.dex */
+public abstract class AbstractC3455a {
+    /* renamed from: a */
+    public static Class m15351a(Type type) {
+        while (!(type instanceof Class)) {
+            if (!(type instanceof ParameterizedType)) {
+                throw new IllegalArgumentException("TODO");
+            }
+            type = ((ParameterizedType) type).getRawType();
+        }
+        return (Class) type;
+    }
+
+    /* renamed from: b */
+    public static boolean m15352b(Class cls) {
+        return cls.isPrimitive() || cls.equals(String.class) || cls.equals(Integer.class) || cls.equals(Long.class) || cls.equals(Double.class) || cls.equals(Float.class) || cls.equals(Boolean.class) || cls.equals(Short.class) || cls.equals(Character.class) || cls.equals(Byte.class) || cls.equals(Void.class);
+    }
+}

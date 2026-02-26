@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:theme="@style/Theme.Aer"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <TextView
+        android:textAppearance="@style/TextAppearance.Aer.Body.XS"
+        android:textColor="@color/aer_gray_900_64"
+        android:ellipsize="end"
+        android:id="@+id/titleText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:maxLines="1"/>
+    <TextView
+        android:textAppearance="@style/TextAppearance.Aer.Body.XS"
+        android:ellipsize="end"
+        android:id="@+id/subTitleText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:maxLines="3"/>
+    <com.google.android.flexbox.FlexboxLayout
+        android:id="@+id/tagsFlexboxContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        app:flexDirection="row"
+        app:flexWrap="wrap"/>
+</merge>

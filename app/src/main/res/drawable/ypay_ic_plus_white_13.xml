@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:height="15dp"
+    android:width="15dp"
+    android:viewportWidth="15"
+    android:viewportHeight="15">
+    <group>
+        <clip-path android:pathData="M0.5,0.5h14v14h-14z"/>
+        <path
+            android:fillColor="#ffffff"
+            android:pathData="M7.5,7.5m-7,0a7,7 0,1 1,14 0a7,7 0,1 1,-14 0"/>
+        <path
+            android:fillColor="@drawable/_ypay_ic_plus_white_13__0_res_0x7f080048"
+            android:pathData="M8.06,11.7L9.425,7.5H14.5C14.5,9.357 13.762,11.137 12.45,12.45C11.137,13.762 9.357,14.5 7.5,14.5C5.643,14.5 3.863,13.762 2.55,12.45C1.237,11.137 0.5,9.357 0.5,7.5C0.5,5.643 1.237,3.863 2.55,2.55C3.863,1.237 5.643,0.5 7.5,0.5C8.234,0.5 8.964,0.615 9.663,0.842L8.068,5.75H3.41L2.84,7.5H7.5L6.135,11.7H8.06ZM9.993,5.75L11.329,1.641C12.79,2.595 13.842,4.061 14.28,5.75H9.993Z"
+            android:fillType="evenOdd"/>
+    </group>
+</vector>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:textSize="@dimen/felin_theme_list_item_primary_text"
+    android:textColor="@color/felin_theme_list_item_primary_text"
+    android:gravity="center_vertical"
+    android:id="@+id/list_primary_text"
+    android:padding="@dimen/felin_theme_list_item_edges_padding"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"/>

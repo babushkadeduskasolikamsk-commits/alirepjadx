@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/ypayPlusCardContainerMain"
+    android:layout_width="@dimen/ypay_grid_138"
+    android:layout_height="@dimen/ypay_grid_96">
+    <View
+        android:id="@+id/ypayPlusNewCardData"
+        android:layout_width="@dimen/ypay_grid_138"
+        android:layout_height="@dimen/ypay_grid_72"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <ImageView
+        android:id="@+id/ypayCarouselCardLogo"
+        android:layout_width="@dimen/ypay_grid_36"
+        android:layout_height="@dimen/ypay_grid_24"
+        android:src="@drawable/ypay_ic_new_card"
+        android:layout_marginStart="@dimen/ypay_grid_8"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <TextView
+        android:textAppearance="@style/YPayTextAppearance.Text.XS.Medium"
+        android:id="@+id/ypayTextview"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/ypay_new_card"
+        android:layout_marginStart="@dimen/ypay_grid_8"
+        app:layout_constraintBottom_toBottomOf="@+id/ypayCarouselCardLogo"
+        app:layout_constraintStart_toEndOf="@+id/ypayCarouselCardLogo"
+        app:layout_constraintTop_toTopOf="@+id/ypayCarouselCardLogo"/>
+    <com.yandex.pay.core.widgets.CashbackBadgeView
+        android:id="@+id/ypayCarouselNewCardCashback"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/ypay_grid_4"
+        android:layout_marginEnd="@dimen/ypay_grid_4"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

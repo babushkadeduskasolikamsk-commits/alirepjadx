@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="false">
+        <set>
+            <objectAnimator
+                android:duration="200"
+                android:valueFrom="@color/ypay_text_link_pressed"
+                android:valueTo="@color/ypay_text_link_normal"
+                android:propertyName="textColor"/>
+        </set>
+    </item>
+    <item android:state_pressed="true">
+        <set>
+            <objectAnimator
+                android:duration="200"
+                android:valueFrom="@color/ypay_text_link_normal"
+                android:valueTo="@color/ypay_text_link_pressed"
+                android:propertyName="textColor"/>
+        </set>
+    </item>
+</selector>

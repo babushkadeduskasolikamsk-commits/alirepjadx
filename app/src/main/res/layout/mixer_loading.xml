@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:theme="@style/Theme.Aer.Fresh"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.fusion.engine.FusionView
+        android:id="@+id/navbar"
+        android:visibility="invisible"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+        <com.aliexpress.aer.kernel.design.progress.CircularProgressView
+            android:layout_gravity="center"
+            style="@style/Widget.Aer.Loader.Fresh.XL"/>
+    </FrameLayout>
+</LinearLayout>

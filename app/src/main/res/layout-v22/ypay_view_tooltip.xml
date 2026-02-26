@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:paddingLeft="@dimen/ypay_tooltip_view_horizontal_padding"
+    android:paddingRight="@dimen/ypay_tooltip_view_horizontal_padding"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:paddingHorizontal="@dimen/ypay_tooltip_view_horizontal_padding">
+    <ImageView
+        android:id="@+id/ypayTooltipPointer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/ypay_tooltip_view_radius"
+        android:layout_marginRight="@dimen/ypay_tooltip_view_radius"
+        android:src="@drawable/ypay_ic_tooltip_pointer"
+        android:layout_marginHorizontal="@dimen/ypay_tooltip_view_radius"/>
+    <TextView
+        android:textAppearance="@style/YPayTextAppearance.Text.SS"
+        android:textColor="@color/ypay_text_primary_static"
+        android:id="@+id/ypayTooltipText"
+        android:background="@drawable/ypay_bg_tooltip"
+        android:paddingLeft="@dimen/ypay_grid_12"
+        android:paddingTop="@dimen/ypay_grid_8"
+        android:paddingRight="@dimen/ypay_grid_12"
+        android:paddingBottom="@dimen/ypay_grid_8"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="@dimen/ypay_grid_12"
+        android:paddingVertical="@dimen/ypay_grid_8"/>
+</merge>

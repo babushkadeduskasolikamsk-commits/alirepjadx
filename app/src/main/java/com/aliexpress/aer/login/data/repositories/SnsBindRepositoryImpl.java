@@ -1,0 +1,148 @@
+package com.aliexpress.aer.login.data.repositories;
+
+import com.aliexpress.aer.login.data.repositories.InterfaceC5684h0;
+import kotlin.jvm.internal.Intrinsics;
+import kotlin.text.StringsKt;
+import p815zg.InterfaceC23407a;
+
+/* loaded from: classes4.dex */
+public final class SnsBindRepositoryImpl implements InterfaceC5684h0 {
+
+    /* renamed from: a */
+    public final InterfaceC23407a f19353a;
+
+    public SnsBindRepositoryImpl(InterfaceC23407a aerNetworkClient) {
+        Intrinsics.checkNotNullParameter(aerNetworkClient, "aerNetworkClient");
+        this.f19353a = aerNetworkClient;
+    }
+
+    /* JADX WARN: Removed duplicated region for block: B:7:0x0013  */
+    @Override // com.aliexpress.aer.login.data.repositories.InterfaceC5684h0
+    /* renamed from: a */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct code enable 'Show inconsistent code' option in preferences
+    */
+    public java.lang.Object mo22874a(java.lang.String r6, kotlin.coroutines.Continuation r7) {
+        /*
+            r5 = this;
+            boolean r0 = r7 instanceof com.aliexpress.aer.login.data.repositories.SnsBindRepositoryImpl$execute$1
+            if (r0 == 0) goto L13
+            r0 = r7
+            com.aliexpress.aer.login.data.repositories.SnsBindRepositoryImpl$execute$1 r0 = (com.aliexpress.aer.login.data.repositories.SnsBindRepositoryImpl$execute$1) r0
+            int r1 = r0.label
+            r2 = -2147483648(0xffffffff80000000, float:-0.0)
+            r3 = r1 & r2
+            if (r3 == 0) goto L13
+            int r1 = r1 - r2
+            r0.label = r1
+            goto L18
+        L13:
+            com.aliexpress.aer.login.data.repositories.SnsBindRepositoryImpl$execute$1 r0 = new com.aliexpress.aer.login.data.repositories.SnsBindRepositoryImpl$execute$1
+            r0.<init>(r5, r7)
+        L18:
+            java.lang.Object r7 = r0.result
+            java.lang.Object r1 = kotlin.coroutines.intrinsics.IntrinsicsKt.getCOROUTINE_SUSPENDED()
+            int r2 = r0.label
+            r3 = 1
+            if (r2 == 0) goto L31
+            if (r2 != r3) goto L29
+            kotlin.ResultKt.throwOnFailure(r7)
+            goto L49
+        L29:
+            java.lang.IllegalStateException r6 = new java.lang.IllegalStateException
+            java.lang.String r7 = "call to 'resume' before 'invoke' with coroutine"
+            r6.<init>(r7)
+            throw r6
+        L31:
+            kotlin.ResultKt.throwOnFailure(r7)
+            zg.a r7 = r5.f19353a
+            gk.y r2 = new gk.y
+            com.aliexpress.aer.login.data.models.FlowSessionIdRequestBody r4 = new com.aliexpress.aer.login.data.models.FlowSessionIdRequestBody
+            r4.<init>(r6)
+            r2.<init>(r4)
+            r0.label = r3
+            java.lang.Object r7 = com.aliexpress.aer.login.tools.utils.NetworkClientKt.m23345b(r7, r2, r0)
+            if (r7 != r1) goto L49
+            return r1
+        L49:
+            com.aliexpress.aer.core.network.pojo.Result r7 = (com.aliexpress.aer.core.network.pojo.Result) r7
+            boolean r6 = r7 instanceof com.aliexpress.aer.core.network.pojo.Result.Success
+            r0 = 0
+            if (r6 == 0) goto L8a
+            com.aliexpress.aer.core.network.pojo.Result$Success r7 = (com.aliexpress.aer.core.network.pojo.Result.Success) r7
+            java.lang.Object r6 = r7.getData()
+            com.aliexpress.aer.login.tools.data.models.MessageResponse r6 = (com.aliexpress.aer.login.tools.data.models.MessageResponse) r6
+            if (r6 == 0) goto L5f
+            java.lang.String r6 = r6.getCode()
+            goto L60
+        L5f:
+            r6 = r0
+        L60:
+            java.lang.String r1 = "OK"
+            boolean r6 = kotlin.jvm.internal.Intrinsics.areEqual(r6, r1)
+            if (r6 == 0) goto L6b
+            com.aliexpress.aer.login.data.repositories.h0$a$b r6 = com.aliexpress.aer.login.data.repositories.InterfaceC5684h0.a.b.f19425a
+            return r6
+        L6b:
+            java.lang.Object r6 = r7.getData()
+            com.aliexpress.aer.login.tools.data.models.MessageResponse r6 = (com.aliexpress.aer.login.tools.data.models.MessageResponse) r6
+            if (r6 == 0) goto L78
+            java.lang.String r6 = r6.getCode()
+            goto L79
+        L78:
+            r6 = r0
+        L79:
+            java.lang.Object r7 = r7.getData()
+            com.aliexpress.aer.login.tools.data.models.MessageResponse r7 = (com.aliexpress.aer.login.tools.data.models.MessageResponse) r7
+            if (r7 == 0) goto L85
+            java.lang.String r0 = r7.getMessage()
+        L85:
+            com.aliexpress.aer.login.data.repositories.h0$a r6 = r5.m22875b(r6, r0)
+            return r6
+        L8a:
+            boolean r6 = r7 instanceof com.aliexpress.aer.core.network.pojo.Result.Error.HasErrorObject
+            r1 = 3
+            if (r6 == 0) goto Lb5
+            com.aliexpress.aer.core.network.pojo.Result$Error$HasErrorObject r7 = (com.aliexpress.aer.core.network.pojo.Result.Error.HasErrorObject) r7
+            java.lang.Object r6 = r7.getError()
+            boolean r7 = r6 instanceof com.aliexpress.aer.core.network.shared.impl.response.MixerResponse.Error
+            if (r7 == 0) goto L9c
+            com.aliexpress.aer.core.network.shared.impl.response.MixerResponse$Error r6 = (com.aliexpress.aer.core.network.shared.impl.response.MixerResponse.Error) r6
+            goto L9d
+        L9c:
+            r6 = r0
+        L9d:
+            if (r6 == 0) goto Laf
+            java.lang.String r7 = r6.getCode()
+            java.lang.String r6 = r6.getMessage()
+            com.aliexpress.aer.login.data.repositories.h0$a r6 = r5.m22875b(r7, r6)
+            if (r6 != 0) goto Lae
+            goto Laf
+        Lae:
+            return r6
+        Laf:
+            com.aliexpress.aer.login.data.repositories.h0$a$a$b r6 = new com.aliexpress.aer.login.data.repositories.h0$a$a$b
+            r6.<init>(r0, r0, r1, r0)
+            return r6
+        Lb5:
+            boolean r6 = r7 instanceof com.aliexpress.aer.core.network.pojo.Result.Error.SomethingWentWrong
+            if (r6 == 0) goto Lbf
+            com.aliexpress.aer.login.data.repositories.h0$a$a$b r6 = new com.aliexpress.aer.login.data.repositories.h0$a$a$b
+            r6.<init>(r0, r0, r1, r0)
+            return r6
+        Lbf:
+            com.aliexpress.aer.login.data.repositories.h0$a$a$b r6 = new com.aliexpress.aer.login.data.repositories.h0$a$a$b
+            r6.<init>(r0, r0, r1, r0)
+            return r6
+        */
+        throw new UnsupportedOperationException("Method not decompiled: com.aliexpress.aer.login.data.repositories.SnsBindRepositoryImpl.mo22874a(java.lang.String, kotlin.coroutines.Continuation):java.lang.Object");
+    }
+
+    /* renamed from: b */
+    public final InterfaceC5684h0.a m22875b(String str, String str2) {
+        Integer intOrNull;
+        int iIntValue = (str == null || (intOrNull = StringsKt.toIntOrNull(str)) == null) ? 400 : intOrNull.intValue();
+        return Intrinsics.areEqual(str, "INVALID_ACCOUNT") ? new InterfaceC5684h0.a.AbstractC23582a.C23583a(Integer.valueOf(iIntValue), str2) : new InterfaceC5684h0.a.AbstractC23582a.b(Integer.valueOf(iIntValue), str2);
+    }
+}

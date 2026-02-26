@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:id="@+id/ll_share_app_info"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <ImageView
+        android:layout_gravity="center_horizontal"
+        android:id="@+id/iv_sub_share_app"
+        android:layout_width="@dimen/space_48dp"
+        android:layout_height="@dimen/space_48dp"
+        android:layout_marginTop="@dimen/space_12dp"
+        android:scaleType="fitCenter"/>
+    <TextView
+        android:layout_gravity="center_horizontal"
+        android:id="@+id/tv_sub_share_app_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_8dp"
+        style="@style/com_text_style_24px_tertiary_999_regular"/>
+</LinearLayout>

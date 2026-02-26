@@ -1,0 +1,21 @@
+package a00;
+
+/* renamed from: a00.n */
+/* loaded from: classes.dex */
+public abstract class AbstractC0028n {
+    /* renamed from: a */
+    public static int m76a(int i11) {
+        int[] iArr = {1, 2, 3};
+        for (int i12 = 0; i12 < 3; i12++) {
+            int i13 = iArr[i12];
+            int i14 = i13 - 1;
+            if (i13 == 0) {
+                throw null;
+            }
+            if (i14 == i11) {
+                return i13;
+            }
+        }
+        return 1;
+    }
+}

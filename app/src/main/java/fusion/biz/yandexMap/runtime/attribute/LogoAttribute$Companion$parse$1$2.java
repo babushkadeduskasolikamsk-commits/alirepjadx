@@ -1,0 +1,23 @@
+package fusion.biz.yandexMap.runtime.attribute;
+
+import fusion.biz.yandexMap.runtime.attribute.LogoAttribute;
+import kotlin.Metadata;
+import kotlin.jvm.functions.Function1;
+import kotlin.jvm.internal.FunctionReferenceImpl;
+import org.jetbrains.annotations.NotNull;
+import org.jetbrains.annotations.Nullable;
+
+@Metadata(m57992k = 3, m57993mv = {1, 9, 0}, m57995xi = 48)
+/* loaded from: classes4.dex */
+public /* synthetic */ class LogoAttribute$Companion$parse$1$2 extends FunctionReferenceImpl implements Function1<Object, LogoAttribute.C14579a> {
+    public LogoAttribute$Companion$parse$1$2(Object obj) {
+        super(1, obj, LogoAttribute.C14579a.a.class, "parse", "parse(Ljava/lang/Object;)Lfusion/biz/yandexMap/runtime/attribute/LogoAttribute$Padding;", 0);
+    }
+
+    /* JADX WARN: Can't rename method to resolve collision */
+    @Override // kotlin.jvm.functions.Function1
+    @NotNull
+    public final LogoAttribute.C14579a invoke(@Nullable Object obj) {
+        return ((LogoAttribute.C14579a.a) this.receiver).m51230a(obj);
+    }
+}

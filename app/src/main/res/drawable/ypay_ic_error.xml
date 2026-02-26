@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="24dp"
+    android:width="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="@color/ypay_text_negative"
+        android:pathData="M12,22C17.523,22 22,17.523 22,12C22,6.477 17.523,2 12,2C6.477,2 2,6.477 2,12C2,17.523 6.477,22 12,22ZM10.5,16.991C10.5,16.124 11.159,15.5 11.991,15.5C12.841,15.5 13.5,16.124 13.5,16.991C13.5,17.858 12.841,18.5 11.991,18.5C11.159,18.5 10.5,17.858 10.5,16.991ZM11.172,6C10.888,6 10.66,6.237 10.673,6.522L10.979,13.522C10.991,13.789 11.211,14 11.479,14H12.521C12.789,14 13.009,13.789 13.021,13.522L13.327,6.522C13.34,6.237 13.112,6 12.828,6H11.172Z"
+        android:fillType="evenOdd"/>
+</vector>

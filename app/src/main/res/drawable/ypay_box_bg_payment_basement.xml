@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android" android:paddingTop="@dimen/ypay_grid_4">
+    <item>
+        <shape android:shape="rectangle">
+            <corners
+                android:topLeftRadius="@dimen/ypay_grid_24"
+                android:topRightRadius="@dimen/ypay_grid_24"/>
+            <solid android:color="@color/ypay_surface_elevated_0"/>
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:background="@drawable/bg_widget"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <ImageView
+        android:id="@+id/iv_widget_icon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="4dp"
+        android:layout_marginRight="4dp"
+        android:src="@drawable/ic_launcher"
+        android:scaleType="center"/>
+    <TextView
+        android:textSize="12sp"
+        android:gravity="center_vertical"
+        android:id="@+id/tv_widget_search"
+        android:background="@drawable/bg_editview"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_margin="4dp"
+        android:hint="@string/looking_for"
+        android:maxLines="1"
+        android:drawablePadding="6dp"
+        android:layout_weight="1"/>
+    <ImageView
+        android:id="@+id/iv_widget_qrcode"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="6dp"
+        android:src="@drawable/qrcode"
+        android:scaleType="fitCenter"/>
+</LinearLayout>

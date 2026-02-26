@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="32dp"
+    android:width="32dp"
+    android:viewportWidth="32"
+    android:viewportHeight="32">
+    <group>
+        <clip-path android:pathData="M0,0h32v32h-32z"/>
+        <path
+            android:fillColor="@color/ypay_default_0"
+            android:pathData="M16,0L16,0A16,16 0,0 1,32 16L32,16A16,16 0,0 1,16 32L16,32A16,16 0,0 1,0 16L0,16A16,16 0,0 1,16 0z"/>
+        <path
+            android:fillColor="#62b22f"
+            android:pathData="M15.535,17.003L18.003,18.626L18.003,21.635L15.524,26.074L15.535,17.003Z"
+            android:fillType="evenOdd"/>
+        <path
+            android:fillColor="#974995"
+            android:pathData="M13.488,15.722L15.95,17.148L8.642,21.587L11.027,17.245L13.488,15.722Z"
+            android:fillType="evenOdd"/>
+        <path
+            android:fillColor="#ee7024"
+            android:pathData="M24.968,11.62L20.265,11.597L18,10.235L15.537,5.926L24.968,11.62Z"
+            android:fillType="evenOdd"/>
+        <path
+            android:fillColor="#fbb61b"
+            android:pathData="M15.537,5.926L17.999,10.235L18.004,16.172L15.522,15.414L15.537,5.926Z"
+            android:fillType="evenOdd"/>
+        <path
+            android:fillColor="#5a58a3"
+            android:pathData="M8.622,10.261L11.035,14.648L11.027,17.246L8.642,21.587L8.622,10.261Z"
+            android:fillType="evenOdd"/>
+        <path
+            android:fillColor="#2188cb"
+            android:pathData="M8.622,10.261L24.931,20.24L20.258,20.273L11.035,14.648L8.622,10.261Z"
+            android:fillType="evenOdd"/>
+        <path
+            android:fillColor="#da0954"
+            android:pathData="M20.265,11.597L24.968,11.621L18.006,15.9L17.999,12.977L20.265,11.597Z"
+            android:fillType="evenOdd"/>
+        <path
+            android:fillColor="#037f37"
+            android:pathData="M18.003,21.635L20.259,20.273L24.932,20.24L15.524,26.074L18.003,21.635Z"
+            android:fillType="evenOdd"/>
+    </group>
+</vector>

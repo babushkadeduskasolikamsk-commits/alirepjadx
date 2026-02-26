@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:theme="@style/Theme.Aer"
+    android:background="?android:attr/selectableItemBackground"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/methodIconImage"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:layout_marginTop="@dimen/space_12"
+        android:layout_marginBottom="@dimen/space_12"
+        android:scaleType="centerInside"
+        android:layout_marginStart="@dimen/space_12"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <TextView
+        android:textAppearance="@style/TextAppearance.Aer.Body.M"
+        android:ellipsize="end"
+        android:id="@+id/methodTitleText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:singleLine="true"
+        android:layout_marginStart="@dimen/space_12"
+        android:layout_marginEnd="@dimen/space_12"
+        app:layout_constraintBottom_toBottomOf="@+id/methodIconImage"
+        app:layout_constraintEnd_toStartOf="@+id/methodIconGo"
+        app:layout_constraintStart_toEndOf="@+id/methodIconImage"
+        app:layout_constraintTop_toTopOf="@+id/methodIconImage"/>
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/methodIconGo"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:layout_marginTop="@dimen/space_12"
+        android:layout_marginBottom="@dimen/space_12"
+        android:scaleType="centerInside"
+        android:layout_marginEnd="@dimen/space_12"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/methodTitleText"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/login_ic_arrow_right"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

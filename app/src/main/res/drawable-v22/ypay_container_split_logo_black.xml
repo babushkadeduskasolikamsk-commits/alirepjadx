@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:drawable="@drawable/ypay_ic_split_logo_black"
+        android:bottom="3dp"
+        android:start="2dp"
+        android:end="2dp"/>
+</layer-list>

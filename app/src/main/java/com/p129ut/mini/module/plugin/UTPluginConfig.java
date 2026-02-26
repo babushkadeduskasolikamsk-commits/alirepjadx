@@ -1,0 +1,35 @@
+package com.p129ut.mini.module.plugin;
+
+import java.io.Serializable;
+import java.util.List;
+
+/* loaded from: classes.dex */
+public class UTPluginConfig implements Serializable {
+    private List<String> close;
+    private List<String> open;
+    private String other;
+
+    public List<String> getClose() {
+        return this.close;
+    }
+
+    public List<String> getOpen() {
+        return this.open;
+    }
+
+    public String getOther() {
+        return this.other;
+    }
+
+    public void setClose(List<String> list) {
+        this.close = list;
+    }
+
+    public void setOpen(List<String> list) {
+        this.open = list;
+    }
+
+    public void setOther(String str) {
+        this.other = str;
+    }
+}

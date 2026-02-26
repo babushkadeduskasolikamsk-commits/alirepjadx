@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:id="@+id/ypay_badge_main_container"
+    android:background="@drawable/ypay_box_bg_plus_badge"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:paddingStart="@dimen/ypay_grid_2"
+    android:paddingEnd="@dimen/ypay_grid_4">
+    <ImageView
+        android:id="@+id/ypay_badge_image"
+        android:layout_width="12dp"
+        android:layout_height="12dp"
+        android:layout_weight="1"
+        app:srcCompat="@drawable/ypay_ic_plus_13"/>
+    <TextView
+        android:textAppearance="@style/YPayTextAppearance.Text.S.Medium"
+        android:textColor="@color/ypay_static_black"
+        android:id="@+id/ypay_badge_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:paddingStart="@dimen/ypay_grid_2"/>
+</LinearLayout>

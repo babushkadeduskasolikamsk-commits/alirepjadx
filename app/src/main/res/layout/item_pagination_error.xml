@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:theme="@style/Theme.Aer"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="16dp"
+    android:paddingStart="16dp"
+    android:paddingEnd="16dp">
+    <TextView
+        android:textAppearance="@style/TextAppearance.Aer.Body.M"
+        android:id="@+id/paginationRetryMessageText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/search_pagination_error_title"/>
+    <com.aliexpress.aer.kernel.design.buttons.AerButton
+        android:id="@+id/paginationRetryButton"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="16dp"
+        android:text="@string/search_pagination_error_buttonTitle"
+        style="@style/Widget.Aer.Button.Medium.Secondary"/>
+</LinearLayout>

@@ -1,0 +1,132 @@
+package cn;
+
+import ad.InterfaceC0180a;
+import android.net.Uri;
+import com.aliexpress.aer.aernetwork.core.CachePolicy;
+import com.aliexpress.aer.aernetwork.core.Method;
+import com.aliexpress.aer.core.network.shared.interceptors.old.retry.C5225a;
+import com.aliexpress.aer.reviews.product.data.pojo.ConfigResult;
+import java.util.Map;
+import kotlin.Unit;
+import kotlin.collections.MapsKt;
+import kotlin.jvm.internal.DefaultConstructorMarker;
+import kotlin.jvm.internal.Intrinsics;
+import p185ed.InterfaceC14221a;
+
+/* renamed from: cn.g */
+/* loaded from: classes4.dex */
+public final class C3725g implements InterfaceC0180a {
+
+    /* renamed from: i */
+    public static final a f12687i = new a(null);
+
+    /* renamed from: a */
+    public InterfaceC14221a f12688a;
+
+    /* renamed from: b */
+    public final String f12689b;
+
+    /* renamed from: c */
+    public final int f12690c;
+
+    /* renamed from: d */
+    public final Class f12691d;
+
+    /* renamed from: e */
+    public final Method f12692e;
+
+    /* renamed from: f */
+    public final Unit f12693f;
+
+    /* renamed from: g */
+    public final Map f12694g;
+
+    /* renamed from: h */
+    public final String f12695h;
+
+    /* renamed from: cn.g$a */
+    public static final class a {
+        public /* synthetic */ a(DefaultConstructorMarker defaultConstructorMarker) {
+            this();
+        }
+
+        /* renamed from: a */
+        public final String m16058a(long j11) {
+            String string = Uri.parse("review/v1/mobile/get-create-review-config").buildUpon().appendQueryParameter("order_line_id", String.valueOf(j11)).toString();
+            Intrinsics.checkNotNullExpressionValue(string, "toString(...)");
+            return string;
+        }
+
+        public a() {
+        }
+    }
+
+    public C3725g(long j11, InterfaceC14221a interfaceC14221a) {
+        this.f12688a = interfaceC14221a;
+        this.f12689b = f12687i.m16058a(j11);
+        this.f12691d = ConfigResult.class;
+        this.f12692e = Method.GET;
+        this.f12694g = MapsKt.emptyMap();
+        this.f12695h = "v1/mobile/get-create-review-config";
+    }
+
+    @Override // com.aliexpress.aer.aernetwork.core.InterfaceC4604e
+    /* renamed from: a, reason: merged with bridge method [inline-methods] */
+    public Unit getBody() {
+        return this.f12693f;
+    }
+
+    @Override // ad.InterfaceC0180a
+    public int getBusinessId() {
+        return this.f12690c;
+    }
+
+    @Override // com.aliexpress.aer.aernetwork.core.InterfaceC4604e
+    public CachePolicy getCachePolicy() {
+        return InterfaceC0180a.a.m602a(this);
+    }
+
+    @Override // ad.InterfaceC0180a
+    public InterfaceC14221a getCallback() {
+        return this.f12688a;
+    }
+
+    @Override // com.aliexpress.aer.aernetwork.core.InterfaceC4604e
+    public Map getHeaders() {
+        return this.f12694g;
+    }
+
+    @Override // com.aliexpress.aer.aernetwork.core.InterfaceC4604e
+    public String getKey() {
+        return this.f12695h;
+    }
+
+    @Override // com.aliexpress.aer.aernetwork.core.InterfaceC4604e
+    public Method getMethod() {
+        return this.f12692e;
+    }
+
+    @Override // ad.InterfaceC0180a
+    public Class getResponseClass() {
+        return this.f12691d;
+    }
+
+    @Override // com.aliexpress.aer.aernetwork.core.InterfaceC4604e
+    public C5225a getRetryPolicy() {
+        return InterfaceC0180a.a.m603b(this);
+    }
+
+    @Override // com.aliexpress.aer.aernetwork.core.InterfaceC4604e
+    public String getUrl() {
+        return this.f12689b;
+    }
+
+    @Override // ad.InterfaceC0180a
+    public void setCallback(InterfaceC14221a interfaceC14221a) {
+        this.f12688a = interfaceC14221a;
+    }
+
+    public /* synthetic */ C3725g(long j11, InterfaceC14221a interfaceC14221a, int i11, DefaultConstructorMarker defaultConstructorMarker) {
+        this(j11, (i11 & 2) != 0 ? null : interfaceC14221a);
+    }
+}
